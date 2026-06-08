@@ -41,43 +41,10 @@ p{margin-bottom:16px;font-size:.9375rem;line-height:1.65}
 .section{padding:20px;background:var(--bg-secondary);border-radius:var(--radius);margin-bottom:16px}
 .contact{margin-top:40px;padding:20px;background:var(--bg-secondary);border-radius:var(--radius);font-size:.875rem;color:var(--text-secondary);line-height:1.8}
 .contact strong{color:var(--text-primary)}
-
-/* Language Toggle */
-.lang-toggle{
-position:relative;
-margin-bottom:32px;
-}
-.lang-toggle select{
-appearance:none;
--webkit-appearance:none;
-background:var(--bg-secondary);
-border:1px solid var(--border);
-border-radius:10px;
-padding:10px 40px 10px 16px;
-font:400 .875rem/1.4 "SF Pro Text","SF Pro",-apple-system,system-ui,sans-serif;
-color:var(--text-primary);
-cursor:pointer;
-width:100%;
-max-width:240px;
-}
-.lang-toggle::after{
-content:"";
-position:absolute;
-top:50%;
-left:216px;
-transform:translateY(-50%);
-width:0;height:0;
-border-left:5px solid transparent;
-border-right:5px solid transparent;
-border-top:5px solid var(--text-secondary);
-pointer-events:none;
-}
-@media(max-width:480px){
-h1{font-size:1.625rem}
-.container{padding:32px 20px 48px}
-.lang-toggle select{max-width:100%}
-.lang-toggle::after{left:calc(100% - 24px)}
-}
+.lang-toggle{position:relative;margin-bottom:32px}
+.lang-toggle select{appearance:none;-webkit-appearance:none;background:var(--bg-secondary);border:1px solid var(--border);border-radius:10px;padding:10px 40px 10px 16px;font:400 .875rem/1.4 "SF Pro Text","SF Pro",-apple-system,system-ui,sans-serif;color:var(--text-primary);cursor:pointer;width:100%;max-width:240px}
+.lang-toggle::after{content:"";position:absolute;top:50%;left:216px;transform:translateY(-50%);width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:5px solid var(--text-secondary);pointer-events:none}
+@media(max-width:480px){h1{font-size:1.625rem}.container{padding:32px 20px 48px}.lang-toggle select{max-width:100%}.lang-toggle::after{left:calc(100% - 24px)}}
 </style>
 </head>
 <body>
@@ -103,33 +70,66 @@ h1{font-size:1.625rem}
 </select>
 </div>
 
+<!-- ENGLISH -->
 <div id="lang-en">
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: June 7, 2026</p>
+<p class="updated">Last updated: June 8, 2026</p>
+
+<div class="section">
+<h2>Data Controller</h2>
+<p>ModePro, Luxembourg. For any privacy-related inquiry, contact us at ModeProApp@proton.me.</p>
+</div>
+
 <div class="section">
 <h2>Data Not Collected</h2>
-<p>ModePro does not collect your personal data. All information you create, including trips, expenses, budgets, to-do items, packing lists, gift lists, events, and photos, is stored on your device and in your private iCloud container if iCloud is enabled. The developer does not have access to your data.</p>
+<p>ModePro does not collect, store, or process your personal data on any external server. All information you create, including trips, expenses, budgets, to-do items, packing lists, gift lists, events, and photos, is stored exclusively on your device and in your private iCloud container if iCloud is enabled. The developer has no access to your data at any time.</p>
 </div>
+
 <div class="section">
 <h2>On-Device Processing</h2>
-<p>All features, including receipt scanning, biometric authentication, and notification scheduling, are processed entirely on your device. No data leaves your device except currency codes sent to an exchange rate service for conversion.</p>
+<p>All features are processed entirely on your device. Receipt scanning uses Apple's built-in Vision framework for text recognition. Photos of receipts are never uploaded to any server, and all extracted text and amounts remain stored only in your private data. Biometric authentication and notification scheduling are also handled locally.</p>
 </div>
+
+<div class="section">
+<h2>Exchange Rate Data</h2>
+<p>To display current exchange rates, ModePro periodically downloads publicly available rate data from ExchangeRate-API (open.er-api.com, operated by AYR Tech Pty Ltd, South Africa) and, if unavailable, from Frankfurter (api.frankfurter.dev, an open-source service powered by the European Central Bank). These requests contain no personal data. No account information, no device identifier, and no user-created content is transmitted. However, your device's IP address is inherently visible to these services as part of any internet connection. ModePro also includes bundled exchange rates, allowing full offline functionality without any network connection.</p>
+</div>
+
 <div class="section">
 <h2>Privacy Permissions</h2>
-<p>Camera: photograph receipts and attach images to items. Photo Library: select or save images. Face ID or Touch ID: protect your data using the Secure Enclave. Notifications: deliver reminders scheduled on your device. You can manage these permissions in Settings at any time.</p>
+<p>Camera: photograph receipts and attach images to items. Photo Library: select or save images. Face ID or Touch ID: protect your data using the Secure Enclave. Notifications: deliver reminders scheduled on your device. All permissions are optional. You can manage or revoke them in Settings > ModePro at any time.</p>
 </div>
+
 <div class="section">
 <h2>No Tracking</h2>
-<p>ModePro does not include third-party analytics, advertising frameworks, or tracking of any kind.</p>
+<p>ModePro does not include third-party analytics, advertising frameworks, tracking pixels, or fingerprinting of any kind. The app does not use the Advertising Identifier (IDFA).</p>
 </div>
+
 <div class="section">
 <h2>In-App Purchases</h2>
-<p>Subscriptions are processed by the App Store. The developer does not receive or store your payment information or Apple ID.</p>
+<p>Subscriptions are processed exclusively by the App Store. The developer does not receive, access, or store your payment information, Apple ID, or any transaction details.</p>
 </div>
+
+<div class="section">
+<h2>Children's Privacy</h2>
+<p>ModePro does not knowingly collect personal data from children under 16. Since the app collects no personal data from any user, no specific age-gating mechanism is required.</p>
+</div>
+
 <div class="section">
 <h2>Data Deletion</h2>
-<p>Delete individual items within ModePro or remove the app to delete all data. Revoke permissions in Settings > ModePro at any time.</p>
+<p>Delete individual items within ModePro or remove the app to delete all local data. If iCloud sync is enabled, data is also removed from your private iCloud container when deleted from the app. You may also manage iCloud storage directly in Settings > Apple ID > iCloud.</p>
 </div>
+
+<div class="section">
+<h2>Your Rights Under GDPR</h2>
+<p>As ModePro does not collect or process personal data, the rights of access, rectification, erasure, portability, restriction, and objection under the General Data Protection Regulation (EU) 2016/679 do not find practical application. Should you have any questions or concerns, you may contact us at ModeProApp@proton.me. You also have the right to lodge a complaint with the Commission Nationale pour la Protection des Données (CNPD), 15 Boulevard du Jazz, L-4370 Belvaux, Luxembourg, cnpd.public.lu.</p>
+</div>
+
+<div class="section">
+<h2>Changes to This Policy</h2>
+<p>If this policy is updated, the revised version will be posted at this URL with a new "Last updated" date. Continued use of ModePro after a change constitutes acceptance of the updated policy.</p>
+</div>
+
 <div class="contact">
 <strong>ModePro</strong><br>
 Luxembourg<br>
@@ -137,33 +137,66 @@ ModeProApp@proton.me
 </div>
 </div>
 
+<!-- FRANÇAIS -->
 <div id="lang-fr" hidden>
 <h1>Politique de confidentialité</h1>
-<p class="updated">Dernière mise à jour : 7 juin 2026</p>
+<p class="updated">Dernière mise à jour : 8 juin 2026</p>
+
+<div class="section">
+<h2>Responsable du traitement</h2>
+<p>ModePro, Luxembourg. Pour toute question relative à la vie privée, contactez-nous à ModeProApp@proton.me.</p>
+</div>
+
 <div class="section">
 <h2>Aucune donnée collectée</h2>
-<p>ModePro ne collecte pas vos données personnelles. Toutes les informations que vous créez, notamment les voyages, dépenses, budgets, tâches, listes de bagages, listes de cadeaux, événements et photos, sont stockées sur votre appareil et dans votre conteneur iCloud privé si iCloud est activé. Le développeur n'a pas accès à vos données.</p>
+<p>ModePro ne collecte, ne stocke et ne traite aucune donnée personnelle sur un serveur externe. Toutes les informations que vous créez, voyages, dépenses, budgets, tâches, listes de bagages, listes de cadeaux, événements et photos, sont stockées exclusivement sur votre appareil et dans votre conteneur iCloud privé si iCloud est activé. Le développeur n'a à aucun moment accès à vos données.</p>
 </div>
+
 <div class="section">
 <h2>Traitement sur l'appareil</h2>
-<p>Toutes les fonctionnalités, y compris la numérisation de reçus, l'authentification biométrique et la planification des notifications, sont traitées entièrement sur votre appareil. Aucune donnée ne quitte votre appareil, à l'exception des codes de devises envoyés à un service de taux de change pour la conversion.</p>
+<p>Toutes les fonctionnalités sont traitées entièrement sur votre appareil. La numérisation de reçus utilise le framework Vision intégré d'Apple pour la reconnaissance de texte. Les photos de reçus ne sont jamais envoyées à un serveur, et tout texte et montant extraits restent uniquement dans vos données privées. L'authentification biométrique et la planification des notifications sont également gérées localement.</p>
 </div>
+
+<div class="section">
+<h2>Données de taux de change</h2>
+<p>Pour afficher les taux de change actuels, ModePro télécharge périodiquement des données de taux publiquement disponibles depuis ExchangeRate-API (open.er-api.com, exploité par AYR Tech Pty Ltd, Afrique du Sud) et, en cas d'indisponibilité, depuis Frankfurter (api.frankfurter.dev, un service open source alimenté par la Banque centrale européenne). Ces requêtes ne contiennent aucune donnée personnelle. Aucune information de compte, aucun identifiant d'appareil et aucun contenu créé par l'utilisateur n'est transmis. Cependant, l'adresse IP de votre appareil est intrinsèquement visible par ces services dans le cadre de toute connexion internet. ModePro inclut également des taux de change intégrés, permettant un fonctionnement hors ligne complet sans aucune connexion réseau.</p>
+</div>
+
 <div class="section">
 <h2>Autorisations de confidentialité</h2>
-<p>Appareil photo : photographier les reçus et joindre des images. Photothèque : sélectionner ou enregistrer des images. Face ID ou Touch ID : protéger vos données via le Secure Enclave. Notifications : envoyer des rappels programmés sur votre appareil. Vous pouvez gérer ces autorisations dans Réglages à tout moment.</p>
+<p>Appareil photo : photographier les reçus et joindre des images. Photothèque : sélectionner ou enregistrer des images. Face ID ou Touch ID : protéger vos données via le Secure Enclave. Notifications : envoyer des rappels programmés sur votre appareil. Toutes les autorisations sont facultatives. Vous pouvez les gérer ou les révoquer dans Réglages > ModePro à tout moment.</p>
 </div>
+
 <div class="section">
 <h2>Aucun suivi</h2>
-<p>ModePro n'inclut aucune analyse tierce, aucun cadre publicitaire ni aucun suivi d'aucune sorte.</p>
+<p>ModePro n'inclut aucune analyse tierce, aucun cadre publicitaire, aucun pixel de suivi ni aucune empreinte numérique d'aucune sorte. L'app n'utilise pas l'identifiant publicitaire (IDFA).</p>
 </div>
+
 <div class="section">
 <h2>Achats intégrés</h2>
-<p>Les abonnements sont traités par l'App Store. Le développeur ne reçoit ni ne stocke vos informations de paiement ou votre identifiant Apple.</p>
+<p>Les abonnements sont traités exclusivement par l'App Store. Le développeur ne reçoit pas, n'accède pas et ne stocke pas vos informations de paiement, votre identifiant Apple ou tout détail de transaction.</p>
 </div>
+
+<div class="section">
+<h2>Vie privée des enfants</h2>
+<p>ModePro ne collecte pas sciemment de données personnelles auprès d'enfants de moins de 16 ans. L'app ne collectant aucune donnée personnelle auprès de quelque utilisateur que ce soit, aucun mécanisme de vérification d'âge n'est nécessaire.</p>
+</div>
+
 <div class="section">
 <h2>Suppression des données</h2>
-<p>Supprimez des éléments individuels dans ModePro ou supprimez l'app pour effacer toutes les données. Révoquez les autorisations dans Réglages > ModePro à tout moment.</p>
+<p>Supprimez des éléments individuels dans ModePro ou supprimez l'app pour effacer toutes les données locales. Si la synchronisation iCloud est activée, les données sont également supprimées de votre conteneur iCloud privé lorsqu'elles sont supprimées de l'app. Vous pouvez également gérer le stockage iCloud directement dans Réglages > Apple ID > iCloud.</p>
 </div>
+
+<div class="section">
+<h2>Vos droits en vertu du RGPD</h2>
+<p>ModePro ne collectant et ne traitant aucune donnée personnelle, les droits d'accès, de rectification, d'effacement, de portabilité, de limitation et d'opposition prévus par le Règlement général sur la protection des données (UE) 2016/679 ne trouvent pas d'application pratique. Pour toute question, contactez-nous à ModeProApp@proton.me. Vous disposez également du droit d'introduire une réclamation auprès de la Commission Nationale pour la Protection des Données (CNPD), 15 Boulevard du Jazz, L-4370 Belvaux, Luxembourg, cnpd.public.lu.</p>
+</div>
+
+<div class="section">
+<h2>Modifications de cette politique</h2>
+<p>En cas de mise à jour, la version révisée sera publiée à cette URL avec une nouvelle date de « Dernière mise à jour ». L'utilisation continue de ModePro après une modification constitue l'acceptation de la politique mise à jour.</p>
+</div>
+
 <div class="contact">
 <strong>ModePro</strong><br>
 Luxembourg<br>
@@ -171,33 +204,66 @@ ModeProApp@proton.me
 </div>
 </div>
 
+<!-- ESPAÑOL -->
 <div id="lang-es" hidden>
 <h1>Política de privacidad</h1>
-<p class="updated">Última actualización: 7 de junio de 2026</p>
+<p class="updated">Última actualización: 8 de junio de 2026</p>
+
+<div class="section">
+<h2>Responsable del tratamiento</h2>
+<p>ModePro, Luxemburgo. Para cualquier consulta relacionada con la privacidad, contáctenos en ModeProApp@proton.me.</p>
+</div>
+
 <div class="section">
 <h2>Datos no recopilados</h2>
-<p>ModePro no recopila tus datos personales. Toda la información que creas, incluidos viajes, gastos, presupuestos, tareas, listas de equipaje, listas de regalos, eventos y fotos, se almacena en tu dispositivo y en tu contenedor privado de iCloud si iCloud está activado. El desarrollador no tiene acceso a tus datos.</p>
+<p>ModePro no recopila, almacena ni procesa sus datos personales en ningún servidor externo. Toda la información que crea, incluidos viajes, gastos, presupuestos, tareas, listas de equipaje, listas de regalos, eventos y fotos, se almacena exclusivamente en su dispositivo y en su contenedor privado de iCloud si iCloud está activado. El desarrollador no tiene acceso a sus datos en ningún momento.</p>
 </div>
+
 <div class="section">
 <h2>Procesamiento en el dispositivo</h2>
-<p>Todas las funciones, incluido el escaneo de recibos, la autenticación biométrica y la programación de notificaciones, se procesan completamente en tu dispositivo. Ningún dato sale de tu dispositivo, excepto los códigos de divisas enviados a un servicio de tipos de cambio para la conversión.</p>
+<p>Todas las funciones se procesan completamente en su dispositivo. El escaneo de recibos utiliza el framework Vision integrado de Apple para el reconocimiento de texto. Las fotos de recibos nunca se suben a ningún servidor, y todo el texto y los montos extraídos permanecen almacenados únicamente en sus datos privados. La autenticación biométrica y la programación de notificaciones también se gestionan localmente.</p>
 </div>
+
+<div class="section">
+<h2>Datos de tipos de cambio</h2>
+<p>Para mostrar los tipos de cambio actuales, ModePro descarga periódicamente datos de tasas de acceso público desde ExchangeRate-API (open.er-api.com, operado por AYR Tech Pty Ltd, Sudáfrica) y, si no está disponible, desde Frankfurter (api.frankfurter.dev, un servicio de código abierto alimentado por el Banco Central Europeo). Estas solicitudes no contienen datos personales. No se transmite información de cuenta, ni identificador de dispositivo, ni contenido creado por el usuario. Sin embargo, la dirección IP de su dispositivo es inherentemente visible para estos servicios como parte de cualquier conexión a internet. ModePro también incluye tipos de cambio integrados, permitiendo funcionalidad completa sin conexión.</p>
+</div>
+
 <div class="section">
 <h2>Permisos de privacidad</h2>
-<p>Cámara: fotografiar recibos y adjuntar imágenes. Fototeca: seleccionar o guardar imágenes. Face ID o Touch ID: proteger tus datos mediante el Secure Enclave. Notificaciones: entregar recordatorios programados en tu dispositivo. Puedes gestionar estos permisos en Ajustes en cualquier momento.</p>
+<p>Cámara: fotografiar recibos y adjuntar imágenes. Fototeca: seleccionar o guardar imágenes. Face ID o Touch ID: proteger sus datos mediante el Secure Enclave. Notificaciones: entregar recordatorios programados en su dispositivo. Todos los permisos son opcionales. Puede gestionarlos o revocarlos en Ajustes > ModePro en cualquier momento.</p>
 </div>
+
 <div class="section">
 <h2>Sin rastreo</h2>
-<p>ModePro no incluye análisis de terceros, marcos publicitarios ni rastreo de ningún tipo.</p>
+<p>ModePro no incluye análisis de terceros, marcos publicitarios, píxeles de rastreo ni huellas digitales de ningún tipo. La app no utiliza el Identificador de Publicidad (IDFA).</p>
 </div>
+
 <div class="section">
 <h2>Compras dentro de la app</h2>
-<p>Las suscripciones son procesadas por el App Store. El desarrollador no recibe ni almacena tu información de pago ni tu Apple ID.</p>
+<p>Las suscripciones son procesadas exclusivamente por el App Store. El desarrollador no recibe, no accede ni almacena su información de pago, Apple ID o detalles de transacción.</p>
 </div>
+
+<div class="section">
+<h2>Privacidad de los niños</h2>
+<p>ModePro no recopila conscientemente datos personales de niños menores de 16 años. Dado que la app no recopila datos personales de ningún usuario, no se requiere ningún mecanismo de verificación de edad.</p>
+</div>
+
 <div class="section">
 <h2>Eliminación de datos</h2>
-<p>Elimina elementos individuales dentro de ModePro o elimina la app para borrar todos los datos. Revoca los permisos en Ajustes > ModePro en cualquier momento.</p>
+<p>Elimine elementos individuales dentro de ModePro o elimine la app para borrar todos los datos locales. Si la sincronización de iCloud está activada, los datos también se eliminan de su contenedor iCloud privado al borrarlos de la app. También puede gestionar el almacenamiento de iCloud directamente en Ajustes > Apple ID > iCloud.</p>
 </div>
+
+<div class="section">
+<h2>Sus derechos bajo el RGPD</h2>
+<p>Dado que ModePro no recopila ni procesa datos personales, los derechos de acceso, rectificación, supresión, portabilidad, limitación y oposición previstos por el Reglamento General de Protección de Datos (UE) 2016/679 no encuentran aplicación práctica. Para cualquier pregunta, contáctenos en ModeProApp@proton.me. También tiene derecho a presentar una reclamación ante la Commission Nationale pour la Protection des Données (CNPD), 15 Boulevard du Jazz, L-4370 Belvaux, Luxemburgo, cnpd.public.lu.</p>
+</div>
+
+<div class="section">
+<h2>Cambios en esta política</h2>
+<p>Si esta política se actualiza, la versión revisada se publicará en esta URL con una nueva fecha de «Última actualización». El uso continuado de ModePro después de un cambio constituye la aceptación de la política actualizada.</p>
+</div>
+
 <div class="contact">
 <strong>ModePro</strong><br>
 Luxembourg<br>
@@ -205,135 +271,66 @@ ModeProApp@proton.me
 </div>
 </div>
 
-<div id="lang-it" hidden>
-<h1>Informativa sulla privacy</h1>
-<p class="updated">Ultimo aggiornamento: 7 giugno 2026</p>
-<div class="section">
-<h2>Nessun dato raccolto</h2>
-<p>ModePro non raccoglie i tuoi dati personali. Tutte le informazioni che crei, inclusi viaggi, spese, budget, attività, liste bagagli, liste regali, eventi e foto, sono archiviate sul tuo dispositivo e nel tuo contenitore iCloud privato se iCloud è abilitato. Lo sviluppatore non ha accesso ai tuoi dati.</p>
-</div>
-<div class="section">
-<h2>Elaborazione sul dispositivo</h2>
-<p>Tutte le funzionalità, inclusa la scansione degli scontrini, l'autenticazione biometrica e la pianificazione delle notifiche, sono elaborate interamente sul tuo dispositivo. Nessun dato lascia il tuo dispositivo, ad eccezione dei codici valuta inviati a un servizio di tassi di cambio per la conversione.</p>
-</div>
-<div class="section">
-<h2>Autorizzazioni per la privacy</h2>
-<p>Fotocamera: fotografare scontrini e allegare immagini. Libreria foto: selezionare o salvare immagini. Face ID o Touch ID: proteggere i tuoi dati tramite il Secure Enclave. Notifiche: inviare promemoria programmati sul tuo dispositivo. Puoi gestire queste autorizzazioni in Impostazioni in qualsiasi momento.</p>
-</div>
-<div class="section">
-<h2>Nessun tracciamento</h2>
-<p>ModePro non include analisi di terze parti, framework pubblicitari o tracciamento di alcun tipo.</p>
-</div>
-<div class="section">
-<h2>Acquisti in-app</h2>
-<p>Gli abbonamenti sono elaborati dall'App Store. Lo sviluppatore non riceve né archivia le tue informazioni di pagamento o il tuo Apple ID.</p>
-</div>
-<div class="section">
-<h2>Eliminazione dei dati</h2>
-<p>Elimina singoli elementi all'interno di ModePro oppure rimuovi l'app per eliminare tutti i dati. Revoca le autorizzazioni in Impostazioni > ModePro in qualsiasi momento.</p>
-</div>
-<div class="contact">
-<strong>ModePro</strong><br>
-Luxembourg<br>
-ModeProApp@proton.me
-</div>
-</div>
-
-<div id="lang-sv" hidden>
-<h1>Integritetspolicy</h1>
-<p class="updated">Senast uppdaterad: 7 juni 2026</p>
-<div class="section">
-<h2>Ingen data samlas in</h2>
-<p>ModePro samlar inte in dina personuppgifter. All information du skapar, inklusive resor, utgifter, budgetar, uppgifter, packningslistor, presentlistor, händelser och foton, lagras på din enhet och i din privata iCloud-behållare om iCloud är aktiverat. Utvecklaren har inte tillgång till dina data.</p>
-</div>
-<div class="section">
-<h2>Bearbetning på enheten</h2>
-<p>Alla funktioner, inklusive kvittoskanning, biometrisk autentisering och notisschemaläggning, bearbetas helt på din enhet. Ingen data lämnar din enhet, förutom valutakoder som skickas till en växelkurstjänst för konvertering.</p>
-</div>
-<div class="section">
-<h2>Integritetsbehörigheter</h2>
-<p>Kamera: fotografera kvitton och bifoga bilder. Fotobibliotek: välja eller spara bilder. Face ID eller Touch ID: skydda dina data med Secure Enclave. Notiser: leverera påminnelser schemalagda på din enhet. Du kan hantera dessa behörigheter i Inställningar när som helst.</p>
-</div>
-<div class="section">
-<h2>Ingen spårning</h2>
-<p>ModePro innehåller ingen tredjepartsanalys, inga reklamramverk eller spårning av något slag.</p>
-</div>
-<div class="section">
-<h2>Köp i appen</h2>
-<p>Prenumerationer hanteras av App Store. Utvecklaren tar inte emot eller lagrar din betalningsinformation eller ditt Apple-ID.</p>
-</div>
-<div class="section">
-<h2>Radering av data</h2>
-<p>Ta bort enskilda objekt i ModePro eller ta bort appen för att radera all data. Återkalla behörigheter i Inställningar > ModePro när som helst.</p>
-</div>
-<div class="contact">
-<strong>ModePro</strong><br>
-Luxembourg<br>
-ModeProApp@proton.me
-</div>
-</div>
-
-<div id="lang-nl" hidden>
-<h1>Privacybeleid</h1>
-<p class="updated">Laatst bijgewerkt: 7 juni 2026</p>
-<div class="section">
-<h2>Geen gegevens verzameld</h2>
-<p>ModePro verzamelt geen persoonlijke gegevens. Alle informatie die je aanmaakt, inclusief reizen, uitgaven, budgetten, taken, paklijsten, cadeaulijsten, evenementen en foto's, wordt opgeslagen op je apparaat en in je privé iCloud-container als iCloud is ingeschakeld. De ontwikkelaar heeft geen toegang tot je gegevens.</p>
-</div>
-<div class="section">
-<h2>Verwerking op het apparaat</h2>
-<p>Alle functies, inclusief het scannen van bonnen, biometrische authenticatie en het plannen van meldingen, worden volledig op je apparaat verwerkt. Er verlaten geen gegevens je apparaat, behalve valutacodes die naar een wisselkoersdienst worden gestuurd voor conversie.</p>
-</div>
-<div class="section">
-<h2>Privacyrechten</h2>
-<p>Camera: bonnen fotograferen en afbeeldingen bijvoegen. Fotobibliotheek: afbeeldingen selecteren of bewaren. Face ID of Touch ID: je gegevens beschermen via de Secure Enclave. Meldingen: herinneringen leveren die op je apparaat zijn gepland. Je kunt deze rechten op elk moment beheren in Instellingen.</p>
-</div>
-<div class="section">
-<h2>Geen tracking</h2>
-<p>ModePro bevat geen analyses van derden, advertentieframeworks of tracking van welke aard dan ook.</p>
-</div>
-<div class="section">
-<h2>In-app-aankopen</h2>
-<p>Abonnementen worden verwerkt door de App Store. De ontwikkelaar ontvangt of bewaart je betalingsgegevens of Apple ID niet.</p>
-</div>
-<div class="section">
-<h2>Gegevens verwijderen</h2>
-<p>Verwijder individuele items in ModePro of verwijder de app om alle gegevens te wissen. Trek rechten in via Instellingen > ModePro op elk moment.</p>
-</div>
-<div class="contact">
-<strong>ModePro</strong><br>
-Luxembourg<br>
-ModeProApp@proton.me
-</div>
-</div>
-
+<!-- DEUTSCH -->
 <div id="lang-de" hidden>
 <h1>Datenschutzrichtlinie</h1>
-<p class="updated">Zuletzt aktualisiert: 7. Juni 2026</p>
+<p class="updated">Zuletzt aktualisiert: 8. Juni 2026</p>
+
+<div class="section">
+<h2>Verantwortlicher</h2>
+<p>ModePro, Luxemburg. Für datenschutzbezogene Anfragen kontaktiere uns unter ModeProApp@proton.me.</p>
+</div>
+
 <div class="section">
 <h2>Keine Daten erfasst</h2>
-<p>ModePro erfasst keine personenbezogenen Daten. Alle Informationen, die du erstellst, einschließlich Reisen, Ausgaben, Budgets, Aufgaben, Packlisten, Geschenklisten, Termine und Fotos, werden auf deinem Gerät und in deinem privaten iCloud-Container gespeichert, wenn iCloud aktiviert ist. Der Entwickler hat keinen Zugriff auf deine Daten.</p>
+<p>ModePro erfasst, speichert und verarbeitet keine personenbezogenen Daten auf einem externen Server. Alle Informationen, die du erstellst, einschließlich Reisen, Ausgaben, Budgets, Aufgaben, Packlisten, Geschenklisten, Termine und Fotos, werden ausschließlich auf deinem Gerät und in deinem privaten iCloud-Container gespeichert, wenn iCloud aktiviert ist. Der Entwickler hat zu keinem Zeitpunkt Zugriff auf deine Daten.</p>
 </div>
+
 <div class="section">
 <h2>Verarbeitung auf dem Gerät</h2>
-<p>Alle Funktionen, einschließlich Belegerfassung, biometrische Authentifizierung und Benachrichtigungsplanung, werden vollständig auf deinem Gerät verarbeitet. Es verlassen keine Daten dein Gerät, mit Ausnahme von Währungscodes, die an einen Wechselkursdienst zur Umrechnung gesendet werden.</p>
+<p>Alle Funktionen werden vollständig auf deinem Gerät verarbeitet. Die Belegerfassung verwendet Apples integriertes Vision-Framework zur Texterkennung. Fotos von Belegen werden niemals auf einen Server hochgeladen, und alle extrahierten Texte und Beträge verbleiben ausschließlich in deinen privaten Daten. Biometrische Authentifizierung und Benachrichtigungsplanung werden ebenfalls lokal verarbeitet.</p>
 </div>
+
+<div class="section">
+<h2>Wechselkursdaten</h2>
+<p>Um aktuelle Wechselkurse anzuzeigen, lädt ModePro regelmäßig öffentlich verfügbare Kursdaten von ExchangeRate-API (open.er-api.com, betrieben von AYR Tech Pty Ltd, Südafrika) und, falls nicht verfügbar, von Frankfurter (api.frankfurter.dev, ein Open-Source-Dienst der Europäischen Zentralbank) herunter. Diese Anfragen enthalten keine personenbezogenen Daten. Es werden keine Kontoinformationen, keine Gerätekennungen und keine benutzererstellten Inhalte übertragen. Die IP-Adresse deines Geräts ist jedoch bei jeder Internetverbindung für diese Dienste sichtbar. ModePro enthält auch integrierte Wechselkurse, die vollständige Offline-Funktionalität ohne Netzwerkverbindung ermöglichen.</p>
+</div>
+
 <div class="section">
 <h2>Datenschutzberechtigungen</h2>
-<p>Kamera: Belege fotografieren und Bilder anhängen. Fotomediathek: Bilder auswählen oder sichern. Face ID oder Touch ID: Deine Daten über die Secure Enclave schützen. Mitteilungen: Erinnerungen liefern, die auf deinem Gerät geplant sind. Du kannst diese Berechtigungen jederzeit in den Einstellungen verwalten.</p>
+<p>Kamera: Belege fotografieren und Bilder anhängen. Fotomediathek: Bilder auswählen oder sichern. Face ID oder Touch ID: Deine Daten über die Secure Enclave schützen. Mitteilungen: Erinnerungen liefern, die auf deinem Gerät geplant sind. Alle Berechtigungen sind optional. Du kannst sie jederzeit unter Einstellungen > ModePro verwalten oder widerrufen.</p>
 </div>
+
 <div class="section">
 <h2>Kein Tracking</h2>
-<p>ModePro enthält keine Analysen von Drittanbietern, keine Werbeframeworks und kein Tracking jeglicher Art.</p>
+<p>ModePro enthält keine Analysen von Drittanbietern, keine Werbeframeworks, keine Tracking-Pixel und kein Fingerprinting jeglicher Art. Die App verwendet nicht den Werbe-Identifier (IDFA).</p>
 </div>
+
 <div class="section">
 <h2>In-App-Käufe</h2>
-<p>Abonnements werden über den App Store abgewickelt. Der Entwickler erhält oder speichert weder deine Zahlungsinformationen noch deine Apple-ID.</p>
+<p>Abonnements werden ausschließlich über den App Store abgewickelt. Der Entwickler erhält, greift nicht auf und speichert weder deine Zahlungsinformationen, deine Apple-ID noch Transaktionsdetails.</p>
 </div>
+
+<div class="section">
+<h2>Datenschutz für Kinder</h2>
+<p>ModePro erfasst wissentlich keine personenbezogenen Daten von Kindern unter 16 Jahren. Da die App keine personenbezogenen Daten von Nutzern erfasst, ist kein Altersverifikationsmechanismus erforderlich.</p>
+</div>
+
 <div class="section">
 <h2>Datenlöschung</h2>
-<p>Lösche einzelne Elemente in ModePro oder entferne die App, um alle Daten zu löschen. Widerrufe Berechtigungen jederzeit unter Einstellungen > ModePro.</p>
+<p>Lösche einzelne Elemente in ModePro oder entferne die App, um alle lokalen Daten zu löschen. Bei aktivierter iCloud-Synchronisation werden Daten auch aus deinem privaten iCloud-Container entfernt, wenn sie in der App gelöscht werden. Du kannst den iCloud-Speicher auch direkt unter Einstellungen > Apple-ID > iCloud verwalten.</p>
 </div>
+
+<div class="section">
+<h2>Deine Rechte nach der DSGVO</h2>
+<p>Da ModePro keine personenbezogenen Daten erhebt oder verarbeitet, finden die Rechte auf Auskunft, Berichtigung, Löschung, Datenübertragbarkeit, Einschränkung und Widerspruch gemäß der Datenschutz-Grundverordnung (EU) 2016/679 keine praktische Anwendung. Bei Fragen kontaktiere uns unter ModeProApp@proton.me. Du hast außerdem das Recht, eine Beschwerde bei der Commission Nationale pour la Protection des Données (CNPD), 15 Boulevard du Jazz, L-4370 Belvaux, Luxemburg, cnpd.public.lu einzureichen.</p>
+</div>
+
+<div class="section">
+<h2>Änderungen dieser Richtlinie</h2>
+<p>Bei einer Aktualisierung wird die überarbeitete Version unter dieser URL mit einem neuen Datum veröffentlicht. Die fortgesetzte Nutzung von ModePro nach einer Änderung gilt als Zustimmung zur aktualisierten Richtlinie.</p>
+</div>
+
 <div class="contact">
 <strong>ModePro</strong><br>
 Luxembourg<br>
@@ -341,33 +338,267 @@ ModeProApp@proton.me
 </div>
 </div>
 
+<!-- ITALIANO -->
+<div id="lang-it" hidden>
+<h1>Informativa sulla privacy</h1>
+<p class="updated">Ultimo aggiornamento: 8 giugno 2026</p>
+
+<div class="section">
+<h2>Titolare del trattamento</h2>
+<p>ModePro, Lussemburgo. Per qualsiasi domanda relativa alla privacy, contattaci a ModeProApp@proton.me.</p>
+</div>
+
+<div class="section">
+<h2>Nessun dato raccolto</h2>
+<p>ModePro non raccoglie, archivia o elabora i tuoi dati personali su alcun server esterno. Tutte le informazioni che crei, inclusi viaggi, spese, budget, attività, liste bagagli, liste regali, eventi e foto, sono archiviate esclusivamente sul tuo dispositivo e nel tuo contenitore iCloud privato se iCloud è abilitato. Lo sviluppatore non ha mai accesso ai tuoi dati.</p>
+</div>
+
+<div class="section">
+<h2>Elaborazione sul dispositivo</h2>
+<p>Tutte le funzionalità sono elaborate interamente sul tuo dispositivo. La scansione degli scontrini utilizza il framework Vision integrato di Apple per il riconoscimento del testo. Le foto degli scontrini non vengono mai caricate su alcun server, e tutto il testo e gli importi estratti rimangono esclusivamente nei tuoi dati privati. L'autenticazione biometrica e la pianificazione delle notifiche sono anch'esse gestite localmente.</p>
+</div>
+
+<div class="section">
+<h2>Dati sui tassi di cambio</h2>
+<p>Per visualizzare i tassi di cambio attuali, ModePro scarica periodicamente dati sui tassi pubblicamente disponibili da ExchangeRate-API (open.er-api.com, gestito da AYR Tech Pty Ltd, Sudafrica) e, se non disponibile, da Frankfurter (api.frankfurter.dev, un servizio open source alimentato dalla Banca Centrale Europea). Queste richieste non contengono dati personali. Non vengono trasmesse informazioni sull'account, identificatori del dispositivo o contenuti creati dall'utente. Tuttavia, l'indirizzo IP del tuo dispositivo è intrinsecamente visibile a questi servizi come parte di qualsiasi connessione internet. ModePro include anche tassi di cambio integrati, permettendo la piena funzionalità offline senza alcuna connessione di rete.</p>
+</div>
+
+<div class="section">
+<h2>Autorizzazioni per la privacy</h2>
+<p>Fotocamera: fotografare scontrini e allegare immagini. Libreria foto: selezionare o salvare immagini. Face ID o Touch ID: proteggere i tuoi dati tramite il Secure Enclave. Notifiche: inviare promemoria programmati sul tuo dispositivo. Tutte le autorizzazioni sono facoltative. Puoi gestirle o revocarle in Impostazioni > ModePro in qualsiasi momento.</p>
+</div>
+
+<div class="section">
+<h2>Nessun tracciamento</h2>
+<p>ModePro non include analisi di terze parti, framework pubblicitari, pixel di tracciamento o fingerprinting di alcun tipo. L'app non utilizza l'Identificatore Pubblicitario (IDFA).</p>
+</div>
+
+<div class="section">
+<h2>Acquisti in-app</h2>
+<p>Gli abbonamenti sono elaborati esclusivamente dall'App Store. Lo sviluppatore non riceve, non accede e non archivia le tue informazioni di pagamento, il tuo Apple ID o dettagli sulle transazioni.</p>
+</div>
+
+<div class="section">
+<h2>Privacy dei minori</h2>
+<p>ModePro non raccoglie consapevolmente dati personali da minori di 16 anni. Poiché l'app non raccoglie dati personali da alcun utente, non è richiesto alcun meccanismo di verifica dell'età.</p>
+</div>
+
+<div class="section">
+<h2>Eliminazione dei dati</h2>
+<p>Elimina singoli elementi in ModePro oppure rimuovi l'app per eliminare tutti i dati locali. Se la sincronizzazione iCloud è attiva, i dati vengono rimossi anche dal tuo contenitore iCloud privato quando vengono eliminati dall'app. Puoi anche gestire lo spazio iCloud direttamente in Impostazioni > Apple ID > iCloud.</p>
+</div>
+
+<div class="section">
+<h2>I tuoi diritti ai sensi del GDPR</h2>
+<p>Poiché ModePro non raccoglie né elabora dati personali, i diritti di accesso, rettifica, cancellazione, portabilità, limitazione e opposizione previsti dal Regolamento Generale sulla Protezione dei Dati (UE) 2016/679 non trovano applicazione pratica. Per qualsiasi domanda, contattaci a ModeProApp@proton.me. Hai inoltre il diritto di presentare un reclamo alla Commission Nationale pour la Protection des Données (CNPD), 15 Boulevard du Jazz, L-4370 Belvaux, Lussemburgo, cnpd.public.lu.</p>
+</div>
+
+<div class="section">
+<h2>Modifiche a questa informativa</h2>
+<p>In caso di aggiornamento, la versione rivista sarà pubblicata a questo URL con una nuova data di aggiornamento. L'uso continuato di ModePro dopo una modifica costituisce accettazione dell'informativa aggiornata.</p>
+</div>
+
+<div class="contact">
+<strong>ModePro</strong><br>
+Luxembourg<br>
+ModeProApp@proton.me
+</div>
+</div>
+
+<!-- SVENSKA -->
+<div id="lang-sv" hidden>
+<h1>Integritetspolicy</h1>
+<p class="updated">Senast uppdaterad: 8 juni 2026</p>
+
+<div class="section">
+<h2>Personuppgiftsansvarig</h2>
+<p>ModePro, Luxemburg. För integritetsfrågor, kontakta oss på ModeProApp@proton.me.</p>
+</div>
+
+<div class="section">
+<h2>Ingen data samlas in</h2>
+<p>ModePro samlar inte in, lagrar eller behandlar dina personuppgifter på någon extern server. All information du skapar, inklusive resor, utgifter, budgetar, uppgifter, packningslistor, presentlistor, händelser och foton, lagras uteslutande på din enhet och i din privata iCloud-behållare om iCloud är aktiverat. Utvecklaren har aldrig tillgång till dina data.</p>
+</div>
+
+<div class="section">
+<h2>Bearbetning på enheten</h2>
+<p>Alla funktioner bearbetas helt på din enhet. Kvittoskanning använder Apples inbyggda Vision-ramverk för textigenkänning. Foton av kvitton laddas aldrig upp till någon server, och all extraherad text och belopp förblir lagrade enbart i dina privata data. Biometrisk autentisering och notisschemaläggning hanteras också lokalt.</p>
+</div>
+
+<div class="section">
+<h2>Växelkursdata</h2>
+<p>För att visa aktuella växelkurser laddar ModePro periodiskt ner offentligt tillgängliga kursdata från ExchangeRate-API (open.er-api.com, drivs av AYR Tech Pty Ltd, Sydafrika) och, om otillgängligt, från Frankfurter (api.frankfurter.dev, en öppen källkodstjänst driven av Europeiska centralbanken). Dessa förfrågningar innehåller inga personuppgifter. Ingen kontoinformation, ingen enhetsidentifierare och inget användargenererat innehåll överförs. Din enhets IP-adress är dock synlig för dessa tjänster som en del av all internetanslutning. ModePro inkluderar också inbyggda växelkurser som möjliggör full offlinefunktionalitet utan nätverksanslutning.</p>
+</div>
+
+<div class="section">
+<h2>Integritetsbehörigheter</h2>
+<p>Kamera: fotografera kvitton och bifoga bilder. Fotobibliotek: välja eller spara bilder. Face ID eller Touch ID: skydda dina data med Secure Enclave. Notiser: leverera påminnelser schemalagda på din enhet. Alla behörigheter är valfria. Du kan hantera eller återkalla dem i Inställningar > ModePro när som helst.</p>
+</div>
+
+<div class="section">
+<h2>Ingen spårning</h2>
+<p>ModePro innehåller ingen tredjepartsanalys, inga reklamramverk, inga spårningspixlar eller fingeravtryck av något slag. Appen använder inte Advertising Identifier (IDFA).</p>
+</div>
+
+<div class="section">
+<h2>Köp i appen</h2>
+<p>Prenumerationer hanteras uteslutande av App Store. Utvecklaren tar inte emot, får inte åtkomst till eller lagrar din betalningsinformation, ditt Apple-ID eller transaktionsdetaljer.</p>
+</div>
+
+<div class="section">
+<h2>Barns integritet</h2>
+<p>ModePro samlar inte medvetet in personuppgifter från barn under 16 år. Eftersom appen inte samlar in personuppgifter från någon användare krävs ingen åldersverifieringsmekanism.</p>
+</div>
+
+<div class="section">
+<h2>Radering av data</h2>
+<p>Ta bort enskilda objekt i ModePro eller ta bort appen för att radera all lokal data. Om iCloud-synkronisering är aktiverad tas data också bort från din privata iCloud-behållare när de raderas i appen. Du kan också hantera iCloud-lagring direkt i Inställningar > Apple-ID > iCloud.</p>
+</div>
+
+<div class="section">
+<h2>Dina rättigheter enligt GDPR</h2>
+<p>Eftersom ModePro inte samlar in eller behandlar personuppgifter finner rättigheterna till tillgång, rättelse, radering, dataportabilitet, begränsning och invändning enligt den allmänna dataskyddsförordningen (EU) 2016/679 ingen praktisk tillämpning. Vid frågor, kontakta oss på ModeProApp@proton.me. Du har också rätt att lämna in ett klagomål till Commission Nationale pour la Protection des Données (CNPD), 15 Boulevard du Jazz, L-4370 Belvaux, Luxemburg, cnpd.public.lu.</p>
+</div>
+
+<div class="section">
+<h2>Ändringar av denna policy</h2>
+<p>Vid uppdatering publiceras den reviderade versionen på denna URL med ett nytt datum. Fortsatt användning av ModePro efter en ändring utgör godkännande av den uppdaterade policyn.</p>
+</div>
+
+<div class="contact">
+<strong>ModePro</strong><br>
+Luxembourg<br>
+ModeProApp@proton.me
+</div>
+</div>
+
+<!-- NEDERLANDS -->
+<div id="lang-nl" hidden>
+<h1>Privacybeleid</h1>
+<p class="updated">Laatst bijgewerkt: 8 juni 2026</p>
+
+<div class="section">
+<h2>Verwerkingsverantwoordelijke</h2>
+<p>ModePro, Luxemburg. Voor privacygerelateerde vragen, neem contact met ons op via ModeProApp@proton.me.</p>
+</div>
+
+<div class="section">
+<h2>Geen gegevens verzameld</h2>
+<p>ModePro verzamelt, slaat niet op en verwerkt geen persoonlijke gegevens op een externe server. Alle informatie die je aanmaakt, inclusief reizen, uitgaven, budgetten, taken, paklijsten, cadeaulijsten, evenementen en foto's, wordt uitsluitend opgeslagen op je apparaat en in je privé iCloud-container als iCloud is ingeschakeld. De ontwikkelaar heeft op geen enkel moment toegang tot je gegevens.</p>
+</div>
+
+<div class="section">
+<h2>Verwerking op het apparaat</h2>
+<p>Alle functies worden volledig op je apparaat verwerkt. Het scannen van bonnen maakt gebruik van Apple's ingebouwde Vision-framework voor tekstherkenning. Foto's van bonnen worden nooit naar een server geüpload en alle geëxtraheerde tekst en bedragen blijven uitsluitend in je privégegevens. Biometrische authenticatie en het plannen van meldingen worden ook lokaal afgehandeld.</p>
+</div>
+
+<div class="section">
+<h2>Wisselkoersgegevens</h2>
+<p>Om actuele wisselkoersen weer te geven, downloadt ModePro periodiek openbaar beschikbare koersgegevens van ExchangeRate-API (open.er-api.com, beheerd door AYR Tech Pty Ltd, Zuid-Afrika) en, indien niet beschikbaar, van Frankfurter (api.frankfurter.dev, een open-source service aangedreven door de Europese Centrale Bank). Deze verzoeken bevatten geen persoonlijke gegevens. Er wordt geen accountinformatie, apparaat-ID of door de gebruiker aangemaakt inhoud verzonden. Het IP-adres van je apparaat is echter inherent zichtbaar voor deze diensten als onderdeel van elke internetverbinding. ModePro bevat ook ingebouwde wisselkoersen, waardoor volledige offline functionaliteit mogelijk is zonder netwerkverbinding.</p>
+</div>
+
+<div class="section">
+<h2>Privacyrechten</h2>
+<p>Camera: bonnen fotograferen en afbeeldingen bijvoegen. Fotobibliotheek: afbeeldingen selecteren of bewaren. Face ID of Touch ID: je gegevens beschermen via de Secure Enclave. Meldingen: herinneringen leveren die op je apparaat zijn gepland. Alle rechten zijn optioneel. Je kunt ze op elk moment beheren of intrekken in Instellingen > ModePro.</p>
+</div>
+
+<div class="section">
+<h2>Geen tracking</h2>
+<p>ModePro bevat geen analyses van derden, advertentieframeworks, trackingpixels of fingerprinting van welke aard dan ook. De app maakt geen gebruik van de Advertising Identifier (IDFA).</p>
+</div>
+
+<div class="section">
+<h2>In-app-aankopen</h2>
+<p>Abonnementen worden uitsluitend verwerkt door de App Store. De ontwikkelaar ontvangt, opent of bewaart je betalingsgegevens, Apple ID of transactiedetails niet.</p>
+</div>
+
+<div class="section">
+<h2>Privacy van kinderen</h2>
+<p>ModePro verzamelt niet bewust persoonlijke gegevens van kinderen onder de 16 jaar. Aangezien de app geen persoonlijke gegevens van welke gebruiker dan ook verzamelt, is er geen leeftijdsverificatiemechanisme vereist.</p>
+</div>
+
+<div class="section">
+<h2>Gegevens verwijderen</h2>
+<p>Verwijder individuele items in ModePro of verwijder de app om alle lokale gegevens te wissen. Als iCloud-synchronisatie is ingeschakeld, worden gegevens ook uit je privé iCloud-container verwijderd wanneer ze uit de app worden verwijderd. Je kunt iCloud-opslag ook rechtstreeks beheren in Instellingen > Apple ID > iCloud.</p>
+</div>
+
+<div class="section">
+<h2>Je rechten onder de AVG</h2>
+<p>Aangezien ModePro geen persoonlijke gegevens verzamelt of verwerkt, vinden de rechten op toegang, rectificatie, wissing, overdraagbaarheid, beperking en bezwaar onder de Algemene Verordening Gegevensbescherming (EU) 2016/679 geen praktische toepassing. Neem voor vragen contact met ons op via ModeProApp@proton.me. Je hebt ook het recht om een klacht in te dienen bij de Commission Nationale pour la Protection des Données (CNPD), 15 Boulevard du Jazz, L-4370 Belvaux, Luxemburg, cnpd.public.lu.</p>
+</div>
+
+<div class="section">
+<h2>Wijzigingen in dit beleid</h2>
+<p>Bij een update wordt de herziene versie op deze URL gepubliceerd met een nieuwe datum. Voortgezet gebruik van ModePro na een wijziging vormt acceptatie van het bijgewerkte beleid.</p>
+</div>
+
+<div class="contact">
+<strong>ModePro</strong><br>
+Luxembourg<br>
+ModeProApp@proton.me
+</div>
+</div>
+
+<!-- PORTUGUÊS (BRASIL) -->
 <div id="lang-pt-BR" hidden>
 <h1>Política de Privacidade</h1>
-<p class="updated">Última atualização: 7 de junho de 2026</p>
+<p class="updated">Última atualização: 8 de junho de 2026</p>
+
+<div class="section">
+<h2>Controlador de dados</h2>
+<p>ModePro, Luxemburgo. Para qualquer consulta relacionada à privacidade, entre em contato conosco em ModeProApp@proton.me.</p>
+</div>
+
 <div class="section">
 <h2>Nenhum dado coletado</h2>
-<p>O ModePro não coleta seus dados pessoais. Todas as informações que você cria, incluindo viagens, despesas, orçamentos, tarefas, listas de bagagem, listas de presentes, eventos e fotos, são armazenadas no seu dispositivo e no seu contêiner privado do iCloud se o iCloud estiver ativado. O desenvolvedor não tem acesso aos seus dados.</p>
+<p>O ModePro não coleta, armazena ou processa seus dados pessoais em nenhum servidor externo. Todas as informações que você cria, incluindo viagens, despesas, orçamentos, tarefas, listas de bagagem, listas de presentes, eventos e fotos, são armazenadas exclusivamente no seu dispositivo e no seu contêiner privado do iCloud se o iCloud estiver ativado. O desenvolvedor não tem acesso aos seus dados em nenhum momento.</p>
 </div>
+
 <div class="section">
 <h2>Processamento no dispositivo</h2>
-<p>Todos os recursos, incluindo digitalização de recibos, autenticação biométrica e agendamento de notificações, são processados inteiramente no seu dispositivo. Nenhum dado sai do seu dispositivo, exceto códigos de moeda enviados a um serviço de taxas de câmbio para conversão.</p>
+<p>Todos os recursos são processados inteiramente no seu dispositivo. A digitalização de recibos utiliza o framework Vision integrado da Apple para reconhecimento de texto. Fotos de recibos nunca são enviadas a qualquer servidor, e todo texto e valores extraídos permanecem armazenados apenas nos seus dados privados. A autenticação biométrica e o agendamento de notificações também são gerenciados localmente.</p>
 </div>
+
+<div class="section">
+<h2>Dados de taxas de câmbio</h2>
+<p>Para exibir taxas de câmbio atuais, o ModePro baixa periodicamente dados de taxas publicamente disponíveis do ExchangeRate-API (open.er-api.com, operado pela AYR Tech Pty Ltd, África do Sul) e, se indisponível, do Frankfurter (api.frankfurter.dev, um serviço de código aberto alimentado pelo Banco Central Europeu). Essas solicitações não contêm dados pessoais. Nenhuma informação de conta, identificador de dispositivo ou conteúdo criado pelo usuário é transmitido. No entanto, o endereço IP do seu dispositivo é inerentemente visível para esses serviços como parte de qualquer conexão à internet. O ModePro também inclui taxas de câmbio integradas, permitindo funcionalidade completa offline sem qualquer conexão de rede.</p>
+</div>
+
 <div class="section">
 <h2>Permissões de privacidade</h2>
-<p>Câmera: fotografar recibos e anexar imagens. Fototeca: selecionar ou salvar imagens. Face ID ou Touch ID: proteger seus dados usando o Secure Enclave. Notificações: entregar lembretes agendados no seu dispositivo. Você pode gerenciar essas permissões em Ajustes a qualquer momento.</p>
+<p>Câmera: fotografar recibos e anexar imagens. Fototeca: selecionar ou salvar imagens. Face ID ou Touch ID: proteger seus dados usando o Secure Enclave. Notificações: entregar lembretes agendados no seu dispositivo. Todas as permissões são opcionais. Você pode gerenciá-las ou revogá-las em Ajustes > ModePro a qualquer momento.</p>
 </div>
+
 <div class="section">
 <h2>Sem rastreamento</h2>
-<p>O ModePro não inclui análises de terceiros, frameworks de publicidade ou rastreamento de qualquer tipo.</p>
+<p>O ModePro não inclui análises de terceiros, frameworks de publicidade, pixels de rastreamento ou fingerprinting de qualquer tipo. O app não utiliza o Identificador de Publicidade (IDFA).</p>
 </div>
+
 <div class="section">
 <h2>Compras no app</h2>
-<p>As assinaturas são processadas pela App Store. O desenvolvedor não recebe nem armazena suas informações de pagamento ou Apple ID.</p>
+<p>As assinaturas são processadas exclusivamente pela App Store. O desenvolvedor não recebe, acessa ou armazena suas informações de pagamento, Apple ID ou detalhes de transação.</p>
 </div>
+
+<div class="section">
+<h2>Privacidade infantil</h2>
+<p>O ModePro não coleta conscientemente dados pessoais de crianças menores de 16 anos. Como o app não coleta dados pessoais de nenhum usuário, nenhum mecanismo de verificação de idade é necessário.</p>
+</div>
+
 <div class="section">
 <h2>Exclusão de dados</h2>
-<p>Exclua itens individuais no ModePro ou remova o app para apagar todos os dados. Revogue permissões em Ajustes > ModePro a qualquer momento.</p>
+<p>Exclua itens individuais no ModePro ou remova o app para apagar todos os dados locais. Se a sincronização do iCloud estiver ativada, os dados também serão removidos do seu contêiner iCloud privado quando excluídos do app. Você também pode gerenciar o armazenamento do iCloud diretamente em Ajustes > Apple ID > iCloud.</p>
 </div>
+
+<div class="section">
+<h2>Seus direitos sob o RGPD</h2>
+<p>Como o ModePro não coleta nem processa dados pessoais, os direitos de acesso, retificação, exclusão, portabilidade, restrição e oposição previstos no Regulamento Geral sobre a Proteção de Dados (UE) 2016/679 não encontram aplicação prática. Para qualquer dúvida, entre em contato conosco em ModeProApp@proton.me. Você também tem o direito de apresentar uma reclamação à Commission Nationale pour la Protection des Données (CNPD), 15 Boulevard du Jazz, L-4370 Belvaux, Luxemburgo, cnpd.public.lu.</p>
+</div>
+
+<div class="section">
+<h2>Alterações nesta política</h2>
+<p>Se esta política for atualizada, a versão revisada será publicada neste URL com uma nova data. O uso continuado do ModePro após uma alteração constitui aceitação da política atualizada.</p>
+</div>
+
 <div class="contact">
 <strong>ModePro</strong><br>
 Luxembourg<br>
@@ -375,242 +606,144 @@ ModeProApp@proton.me
 </div>
 </div>
 
+<!-- 简体中文 -->
 <div id="lang-zh-Hans" hidden>
 <h1>隐私政策</h1>
-<p class="updated">最后更新：2026 年 6 月 7 日</p>
-<div class="section">
-<h2>未收集数据</h2>
-<p>ModePro 不会收集你的个人数据。你创建的所有信息，包括旅行、支出、预算、待办事项、行李清单、礼物清单、日程和照片，均存储在你的设备上以及你的私有 iCloud 容器中（如果 iCloud 已启用）。开发者无法访问你的数据。</p>
-</div>
-<div class="section">
-<h2>设备端处理</h2>
-<p>所有功能，包括收据扫描、生物识别认证和通知调度，均完全在你的设备上处理。除发送至汇率服务的货币代码外，没有任何数据离开你的设备。</p>
-</div>
-<div class="section">
-<h2>隐私权限</h2>
-<p>相机：拍摄收据并附加图片。照片图库：选择或存储图片。面容 ID 或触控 ID：通过安全隔区保护你的数据。通知：发送在你设备上安排的提醒。你可以随时在"设置"中管理这些权限。</p>
-</div>
-<div class="section">
-<h2>无追踪</h2>
-<p>ModePro 不包含任何第三方分析、广告框架或任何形式的追踪。</p>
-</div>
-<div class="section">
-<h2>App 内购买</h2>
-<p>订阅由 App Store 处理。开发者不会接收或存储你的付款信息或 Apple ID。</p>
-</div>
-<div class="section">
-<h2>数据删除</h2>
-<p>在 ModePro 中删除单个项目，或移除 App 以删除所有数据。随时在"设置">"ModePro"中撤销权限。</p>
-</div>
-<div class="contact">
-<strong>ModePro</strong><br>
-Luxembourg<br>
-ModeProApp@proton.me
-</div>
+<p class="updated">最后更新：2026 年 6 月 8 日</p>
+
+<div class="section"><h2>数据控制者</h2><p>ModePro，卢森堡。如有任何隐私相关问题，请通过 ModeProApp@proton.me 联系我们。</p></div>
+<div class="section"><h2>未收集数据</h2><p>ModePro 不会在任何外部服务器上收集、存储或处理你的个人数据。你创建的所有信息，包括旅行、支出、预算、待办事项、行李清单、礼物清单、日程和照片，均专门存储在你的设备上以及你的私有 iCloud 容器中（如果 iCloud 已启用）。开发者在任何时候都无法访问你的数据。</p></div>
+<div class="section"><h2>设备端处理</h2><p>所有功能均完全在你的设备上处理。收据扫描使用 Apple 内置的 Vision 框架进行文字识别。收据照片永远不会上传至任何服务器，所有提取的文字和金额仅保留在你的私有数据中。生物识别认证和通知调度也在本地处理。</p></div>
+<div class="section"><h2>汇率数据</h2><p>为显示最新汇率，ModePro 会定期从 ExchangeRate-API（open.er-api.com，由南非 AYR Tech Pty Ltd 运营）下载公开可用的汇率数据，如不可用，则从 Frankfurter（api.frankfurter.dev，由欧洲中央银行提供数据的开源服务）下载。这些请求不包含任何个人数据。不传输账户信息、设备标识符或用户创建的内容。但是，作为任何互联网连接的一部分，你的设备 IP 地址对这些服务是固有可见的。ModePro 还包含内置汇率，允许在没有网络连接的情况下完全离线运行。</p></div>
+<div class="section"><h2>隐私权限</h2><p>相机：拍摄收据并附加图片。照片图库：选择或存储图片。面容 ID 或触控 ID：通过安全隔区保护你的数据。通知：发送在你设备上安排的提醒。所有权限均为可选。你可以随时在"设置">"ModePro"中管理或撤销这些权限。</p></div>
+<div class="section"><h2>无追踪</h2><p>ModePro 不包含任何第三方分析、广告框架、跟踪像素或任何形式的指纹识别。本 App 不使用广告标识符（IDFA）。</p></div>
+<div class="section"><h2>App 内购买</h2><p>订阅完全由 App Store 处理。开发者不会接收、访问或存储你的付款信息、Apple ID 或任何交易详情。</p></div>
+<div class="section"><h2>儿童隐私</h2><p>ModePro 不会故意收集 16 岁以下儿童的个人数据。由于本 App 不收集任何用户的个人数据，因此不需要年龄验证机制。</p></div>
+<div class="section"><h2>数据删除</h2><p>在 ModePro 中删除单个项目或移除 App 以删除所有本地数据。如果 iCloud 同步已启用，当从 App 中删除数据时，数据也会从你的私有 iCloud 容器中移除。你也可以直接在"设置">"Apple ID">"iCloud"中管理 iCloud 存储。</p></div>
+<div class="section"><h2>你在 GDPR 下的权利</h2><p>由于 ModePro 不收集或处理个人数据，《通用数据保护条例》（EU）2016/679 规定的访问、更正、删除、数据可携带性、限制和反对权不具有实际适用性。如有任何问题，请通过 ModeProApp@proton.me 联系我们。你还有权向卢森堡国家数据保护委员会（CNPD）提出投诉：15 Boulevard du Jazz, L-4370 Belvaux, Luxembourg, cnpd.public.lu。</p></div>
+<div class="section"><h2>本政策的变更</h2><p>如本政策有更新，修订版本将以新日期发布在此 URL。在变更后继续使用 ModePro 即表示接受更新后的政策。</p></div>
+
+<div class="contact"><strong>ModePro</strong><br>Luxembourg<br>ModeProApp@proton.me</div>
 </div>
 
+<!-- 한국어 -->
 <div id="lang-ko" hidden>
 <h1>개인정보 처리방침</h1>
-<p class="updated">최종 업데이트: 2026년 6월 7일</p>
-<div class="section">
-<h2>수집하는 데이터 없음</h2>
-<p>ModePro는 사용자의 개인 데이터를 수집하지 않습니다. 여행, 지출, 예산, 할 일, 짐 목록, 선물 목록, 일정, 사진을 포함하여 사용자가 생성하는 모든 정보는 기기와 iCloud가 활성화된 경우 개인 iCloud 컨테이너에 저장됩니다. 개발자는 사용자의 데이터에 접근할 수 없습니다.</p>
-</div>
-<div class="section">
-<h2>기기 내 처리</h2>
-<p>영수증 스캔, 생체 인증, 알림 예약을 포함한 모든 기능은 전적으로 기기에서 처리됩니다. 환율 서비스로 전송되는 통화 코드를 제외하고 어떠한 데이터도 기기를 떠나지 않습니다.</p>
-</div>
-<div class="section">
-<h2>개인정보 보호 권한</h2>
-<p>카메라: 영수증 촬영 및 이미지 첨부. 사진 보관함: 이미지 선택 또는 저장. Face ID 또는 Touch ID: Secure Enclave를 통한 데이터 보호. 알림: 기기에서 예약된 알림 전송. 설정에서 언제든지 이러한 권한을 관리할 수 있습니다.</p>
-</div>
-<div class="section">
-<h2>추적 없음</h2>
-<p>ModePro에는 타사 분석, 광고 프레임워크 또는 어떤 종류의 추적도 포함되어 있지 않습니다.</p>
-</div>
-<div class="section">
-<h2>앱 내 구입</h2>
-<p>구독은 App Store에서 처리됩니다. 개발자는 사용자의 결제 정보나 Apple ID를 수신하거나 저장하지 않습니다.</p>
-</div>
-<div class="section">
-<h2>데이터 삭제</h2>
-<p>ModePro 내에서 개별 항목을 삭제하거나 앱을 제거하여 모든 데이터를 삭제하십시오. 설정 > ModePro에서 언제든지 권한을 철회할 수 있습니다.</p>
-</div>
-<div class="contact">
-<strong>ModePro</strong><br>
-Luxembourg<br>
-ModeProApp@proton.me
-</div>
+<p class="updated">최종 업데이트: 2026년 6월 8일</p>
+
+<div class="section"><h2>데이터 관리자</h2><p>ModePro, 룩셈부르크. 개인정보 관련 문의는 ModeProApp@proton.me으로 연락해 주십시오.</p></div>
+<div class="section"><h2>수집하는 데이터 없음</h2><p>ModePro는 외부 서버에서 귀하의 개인 데이터를 수집, 저장 또는 처리하지 않습니다. 귀하가 생성하는 모든 정보, 여행, 지출, 예산, 할 일, 짐 목록, 선물 목록, 일정, 사진 포함, 는 귀하의 기기와 iCloud가 활성화된 경우 개인 iCloud 컨테이너에만 저장됩니다. 개발자는 어떤 시점에서도 귀하의 데이터에 접근할 수 없습니다.</p></div>
+<div class="section"><h2>기기 내 처리</h2><p>모든 기능은 전적으로 귀하의 기기에서 처리됩니다. 영수증 스캔은 Apple의 내장 Vision 프레임워크를 사용하여 텍스트를 인식합니다. 영수증 사진은 절대로 서버에 업로드되지 않으며, 추출된 모든 텍스트와 금액은 귀하의 개인 데이터에만 저장됩니다. 생체 인증과 알림 예약도 로컬에서 처리됩니다.</p></div>
+<div class="section"><h2>환율 데이터</h2><p>현재 환율을 표시하기 위해 ModePro는 ExchangeRate-API(open.er-api.com, 남아프리카 AYR Tech Pty Ltd 운영) 및 이용 불가 시 Frankfurter(api.frankfurter.dev, 유럽중앙은행 데이터 기반 오픈 소스 서비스)에서 공개적으로 이용 가능한 환율 데이터를 주기적으로 다운로드합니다. 이러한 요청에는 개인 데이터가 포함되지 않습니다. 계정 정보, 기기 식별자 또는 사용자 생성 콘텐츠가 전송되지 않습니다. 그러나 모든 인터넷 연결의 일부로서 귀하의 기기 IP 주소는 해당 서비스에 본질적으로 노출됩니다. ModePro에는 내장 환율도 포함되어 있어 네트워크 연결 없이도 완전한 오프라인 기능을 제공합니다.</p></div>
+<div class="section"><h2>개인정보 보호 권한</h2><p>카메라: 영수증 촬영 및 이미지 첨부. 사진 보관함: 이미지 선택 또는 저장. Face ID 또는 Touch ID: Secure Enclave를 통한 데이터 보호. 알림: 기기에서 예약된 알림 전송. 모든 권한은 선택 사항입니다. 설정 > ModePro에서 언제든지 관리하거나 철회할 수 있습니다.</p></div>
+<div class="section"><h2>추적 없음</h2><p>ModePro에는 타사 분석, 광고 프레임워크, 추적 픽셀 또는 어떤 종류의 핑거프린팅도 포함되어 있지 않습니다. 이 앱은 광고 식별자(IDFA)를 사용하지 않습니다.</p></div>
+<div class="section"><h2>앱 내 구입</h2><p>구독은 App Store에서만 처리됩니다. 개발자는 귀하의 결제 정보, Apple ID 또는 거래 세부 정보를 수신, 접근 또는 저장하지 않습니다.</p></div>
+<div class="section"><h2>아동 개인정보 보호</h2><p>ModePro는 16세 미만 아동의 개인 데이터를 의도적으로 수집하지 않습니다. 이 앱은 어떤 사용자로부터도 개인 데이터를 수집하지 않으므로 연령 확인 메커니즘이 필요하지 않습니다.</p></div>
+<div class="section"><h2>데이터 삭제</h2><p>ModePro 내에서 개별 항목을 삭제하거나 앱을 제거하여 모든 로컬 데이터를 삭제하십시오. iCloud 동기화가 활성화된 경우 앱에서 삭제하면 개인 iCloud 컨테이너에서도 데이터가 제거됩니다. 설정 > Apple ID > iCloud에서 직접 iCloud 저장 공간을 관리할 수도 있습니다.</p></div>
+<div class="section"><h2>GDPR에 따른 귀하의 권리</h2><p>ModePro가 개인 데이터를 수집하거나 처리하지 않으므로, 일반 데이터 보호 규정(EU) 2016/679에 따른 접근, 정정, 삭제, 이동, 제한 및 반대 권리는 실질적인 적용이 없습니다. 질문이 있으시면 ModeProApp@proton.me으로 연락해 주십시오. 또한 룩셈부르크 국가 데이터 보호 위원회(CNPD)에 불만을 제기할 권리가 있습니다: 15 Boulevard du Jazz, L-4370 Belvaux, Luxembourg, cnpd.public.lu.</p></div>
+<div class="section"><h2>본 정책의 변경</h2><p>본 정책이 업데이트되면 수정된 버전이 새 날짜와 함께 이 URL에 게시됩니다. 변경 후 ModePro를 계속 사용하면 업데이트된 정책에 동의하는 것으로 간주됩니다.</p></div>
+
+<div class="contact"><strong>ModePro</strong><br>Luxembourg<br>ModeProApp@proton.me</div>
 </div>
 
+<!-- 日本語 -->
 <div id="lang-ja" hidden>
 <h1>プライバシーポリシー</h1>
-<p class="updated">最終更新日：2026年6月7日</p>
-<div class="section">
-<h2>収集されるデータなし</h2>
-<p>ModeProはお客様の個人データを収集しません。旅行、支出、予算、To-Do、荷造りリスト、ギフトリスト、イベント、写真を含む、お客様が作成するすべての情報は、お客様のデバイスおよびiCloudが有効な場合はプライベートiCloudコンテナに保存されます。開発者はお客様のデータにアクセスできません。</p>
-</div>
-<div class="section">
-<h2>デバイス上での処理</h2>
-<p>レシートスキャン、生体認証、通知スケジュールを含むすべての機能は、完全にお客様のデバイス上で処理されます。為替レートサービスに送信される通貨コードを除き、データがデバイスから送信されることはありません。</p>
-</div>
-<div class="section">
-<h2>プライバシー許可</h2>
-<p>カメラ：レシートの撮影と画像の添付。フォトライブラリ：画像の選択または保存。Face IDまたはTouch ID：Secure Enclaveによるデータ保護。通知：デバイスでスケジュールされたリマインダーの配信。これらの許可は「設定」からいつでも管理できます。</p>
-</div>
-<div class="section">
-<h2>トラッキングなし</h2>
-<p>ModeProにはサードパーティの分析、広告フレームワーク、またはいかなる種類のトラッキングも含まれていません。</p>
-</div>
-<div class="section">
-<h2>App内課金</h2>
-<p>サブスクリプションはApp Storeで処理されます。開発者はお客様の支払い情報やApple IDを受け取ったり保存したりしません。</p>
-</div>
-<div class="section">
-<h2>データの削除</h2>
-<p>ModePro内で個別の項目を削除するか、Appを削除してすべてのデータを消去してください。「設定」>「ModePro」からいつでも許可を取り消すことができます。</p>
-</div>
-<div class="contact">
-<strong>ModePro</strong><br>
-Luxembourg<br>
-ModeProApp@proton.me
-</div>
+<p class="updated">最終更新日：2026年6月8日</p>
+
+<div class="section"><h2>データ管理者</h2><p>ModePro、ルクセンブルク。プライバシーに関するお問い合わせは ModeProApp@proton.me までご連絡ください。</p></div>
+<div class="section"><h2>収集されるデータなし</h2><p>ModeProは外部サーバー上でお客様の個人データを収集、保存、または処理しません。旅行、支出、予算、To-Do、荷造りリスト、ギフトリスト、イベント、写真を含む、お客様が作成するすべての情報は、お客様のデバイスおよびiCloudが有効な場合はプライベートiCloudコンテナに排他的に保存されます。開発者はいかなる時もお客様のデータにアクセスできません。</p></div>
+<div class="section"><h2>デバイス上での処理</h2><p>すべての機能はお客様のデバイス上で完全に処理されます。レシートスキャンはApple内蔵のVisionフレームワークによるテキスト認識を使用します。レシートの写真がサーバーにアップロードされることは一切なく、抽出されたすべてのテキストと金額はお客様のプライベートデータにのみ保存されます。生体認証と通知スケジュールもローカルで処理されます。</p></div>
+<div class="section"><h2>為替レートデータ</h2><p>最新の為替レートを表示するため、ModeProはExchangeRate-API（open.er-api.com、南アフリカのAYR Tech Pty Ltd運営）から公開利用可能なレートデータを定期的にダウンロードし、利用不可の場合はFrankfurter（api.frankfurter.dev、欧州中央銀行のデータに基づくオープンソースサービス）からダウンロードします。これらのリクエストには個人データは含まれません。アカウント情報、デバイス識別子、ユーザー作成コンテンツは一切送信されません。ただし、あらゆるインターネット接続の一部として、お客様のデバイスのIPアドレスはこれらのサービスに対して本質的に可視です。ModeProにはバンドルされた為替レートも含まれており、ネットワーク接続なしでも完全なオフライン機能を提供します。</p></div>
+<div class="section"><h2>プライバシー許可</h2><p>カメラ：レシートの撮影と画像の添付。フォトライブラリ：画像の選択または保存。Face IDまたはTouch ID：Secure Enclaveによるデータ保護。通知：デバイスでスケジュールされたリマインダーの配信。すべての許可はオプションです。「設定」>「ModePro」からいつでも管理または取り消すことができます。</p></div>
+<div class="section"><h2>トラッキングなし</h2><p>ModeProにはサードパーティの分析、広告フレームワーク、トラッキングピクセル、またはいかなる種類のフィンガープリントも含まれていません。本Appは広告識別子（IDFA）を使用しません。</p></div>
+<div class="section"><h2>App内課金</h2><p>サブスクリプションはApp Storeによってのみ処理されます。開発者はお客様の支払い情報、Apple ID、または取引の詳細を受け取ったり、アクセスしたり、保存したりしません。</p></div>
+<div class="section"><h2>お子様のプライバシー</h2><p>ModeProは16歳未満のお子様から意図的に個人データを収集しません。本Appはいかなるユーザーからも個人データを収集しないため、年齢確認メカニズムは不要です。</p></div>
+<div class="section"><h2>データの削除</h2><p>ModePro内で個別の項目を削除するか、Appを削除してすべてのローカルデータを消去してください。iCloud同期が有効な場合、Appから削除するとプライベートiCloudコンテナからもデータが削除されます。「設定」>「Apple ID」>「iCloud」からiCloudストレージを直接管理することもできます。</p></div>
+<div class="section"><h2>GDPRに基づくお客様の権利</h2><p>ModeProは個人データを収集・処理しないため、一般データ保護規則（EU）2016/679に基づくアクセス、訂正、消去、データポータビリティ、制限、異議申し立ての権利は実質的に適用されません。ご質問がございましたら、ModeProApp@proton.meまでご連絡ください。また、ルクセンブルク国家データ保護委員会（CNPD）に苦情を申し立てる権利があります：15 Boulevard du Jazz, L-4370 Belvaux, Luxembourg, cnpd.public.lu。</p></div>
+<div class="section"><h2>本ポリシーの変更</h2><p>本ポリシーが更新された場合、改訂版は新しい日付とともにこのURLに掲載されます。変更後もModeProの使用を継続することは、更新されたポリシーへの同意を意味します。</p></div>
+
+<div class="contact"><strong>ModePro</strong><br>Luxembourg<br>ModeProApp@proton.me</div>
 </div>
 
+<!-- NORSK BOKMÅL -->
 <div id="lang-nb" hidden>
 <h1>Personvernerklæring</h1>
-<p class="updated">Sist oppdatert: 7. juni 2026</p>
-<div class="section">
-<h2>Ingen data samles inn</h2>
-<p>ModePro samler ikke inn dine personlige data. All informasjon du oppretter, inkludert reiser, utgifter, budsjetter, oppgaver, pakkelister, gavelister, hendelser og bilder, lagres på enheten din og i din private iCloud-beholder hvis iCloud er aktivert. Utvikleren har ikke tilgang til dine data.</p>
-</div>
-<div class="section">
-<h2>Behandling på enheten</h2>
-<p>Alle funksjoner, inkludert kvitteringsskanning, biometrisk autentisering og varslingsplanlegging, behandles helt på enheten din. Ingen data forlater enheten din, bortsett fra valutakoder som sendes til en vekslingskurstjeneste for konvertering.</p>
-</div>
-<div class="section">
-<h2>Personverntillatelser</h2>
-<p>Kamera: fotografere kvitteringer og legge ved bilder. Bildebibliotek: velge eller lagre bilder. Face ID eller Touch ID: beskytte dataene dine via Secure Enclave. Varsler: levere påminnelser som er planlagt på enheten din. Du kan administrere disse tillatelsene i Innstillinger når som helst.</p>
-</div>
-<div class="section">
-<h2>Ingen sporing</h2>
-<p>ModePro inneholder ingen tredjepartsanalyse, annonserammeverk eller sporing av noe slag.</p>
-</div>
-<div class="section">
-<h2>Kjøp i appen</h2>
-<p>Abonnementer behandles av App Store. Utvikleren mottar eller lagrer ikke betalingsinformasjonen din eller Apple-ID-en din.</p>
-</div>
-<div class="section">
-<h2>Sletting av data</h2>
-<p>Slett individuelle elementer i ModePro eller fjern appen for å slette all data. Tilbakekall tillatelser i Innstillinger > ModePro når som helst.</p>
-</div>
-<div class="contact">
-<strong>ModePro</strong><br>
-Luxembourg<br>
-ModeProApp@proton.me
-</div>
+<p class="updated">Sist oppdatert: 8. juni 2026</p>
+
+<div class="section"><h2>Behandlingsansvarlig</h2><p>ModePro, Luxembourg. For personvernrelaterte henvendelser, kontakt oss på ModeProApp@proton.me.</p></div>
+<div class="section"><h2>Ingen data samles inn</h2><p>ModePro samler ikke inn, lagrer eller behandler dine personlige data på noen ekstern server. All informasjon du oppretter, inkludert reiser, utgifter, budsjetter, oppgaver, pakkelister, gavelister, hendelser og bilder, lagres utelukkende på enheten din og i din private iCloud-beholder hvis iCloud er aktivert. Utvikleren har aldri tilgang til dine data.</p></div>
+<div class="section"><h2>Behandling på enheten</h2><p>Alle funksjoner behandles helt på enheten din. Kvitteringsskanning bruker Apples innebygde Vision-rammeverk for tekstgjenkjenning. Bilder av kvitteringer lastes aldri opp til noen server, og all uthentet tekst og beløp forblir lagret kun i dine private data. Biometrisk autentisering og varslingsplanlegging håndteres også lokalt.</p></div>
+<div class="section"><h2>Valutakursdata</h2><p>For å vise gjeldende valutakurser laster ModePro periodisk ned offentlig tilgjengelige kursdata fra ExchangeRate-API (open.er-api.com, drevet av AYR Tech Pty Ltd, Sør-Afrika) og, hvis utilgjengelig, fra Frankfurter (api.frankfurter.dev, en åpen kildekode-tjeneste drevet av Den europeiske sentralbanken). Disse forespørslene inneholder ingen personlige data. Ingen kontoinformasjon, enhetsidentifikator eller brukeropprettet innhold overføres. Enhetens IP-adresse er imidlertid iboende synlig for disse tjenestene som del av enhver internettforbindelse. ModePro inkluderer også innebygde valutakurser som muliggjør full offline-funksjonalitet uten nettverkstilkobling.</p></div>
+<div class="section"><h2>Personverntillatelser</h2><p>Kamera: fotografere kvitteringer og legge ved bilder. Bildebibliotek: velge eller lagre bilder. Face ID eller Touch ID: beskytte dataene dine via Secure Enclave. Varsler: levere påminnelser som er planlagt på enheten din. Alle tillatelser er valgfrie. Du kan administrere eller tilbakekalle dem i Innstillinger > ModePro når som helst.</p></div>
+<div class="section"><h2>Ingen sporing</h2><p>ModePro inneholder ingen tredjepartsanalyse, annonserammeverk, sporingspikler eller fingeravtrykk av noe slag. Appen bruker ikke annonseidentifikatoren (IDFA).</p></div>
+<div class="section"><h2>Kjøp i appen</h2><p>Abonnementer behandles utelukkende av App Store. Utvikleren mottar ikke, får ikke tilgang til eller lagrer betalingsinformasjonen din, Apple-ID-en din eller transaksjonsdetaljer.</p></div>
+<div class="section"><h2>Barns personvern</h2><p>ModePro samler ikke bevisst inn personlige data fra barn under 16 år. Siden appen ikke samler inn personlige data fra noen bruker, kreves ingen aldersverifiseringsmekanisme.</p></div>
+<div class="section"><h2>Sletting av data</h2><p>Slett individuelle elementer i ModePro eller fjern appen for å slette all lokal data. Hvis iCloud-synkronisering er aktivert, fjernes data også fra din private iCloud-beholder når de slettes fra appen. Du kan også administrere iCloud-lagring direkte i Innstillinger > Apple-ID > iCloud.</p></div>
+<div class="section"><h2>Dine rettigheter under GDPR</h2><p>Siden ModePro ikke samler inn eller behandler personlige data, finner rettighetene til tilgang, retting, sletting, dataportabilitet, begrensning og innsigelse under den generelle personvernforordningen (EU) 2016/679 ingen praktisk anvendelse. For spørsmål, kontakt oss på ModeProApp@proton.me. Du har også rett til å klage til Commission Nationale pour la Protection des Données (CNPD), 15 Boulevard du Jazz, L-4370 Belvaux, Luxembourg, cnpd.public.lu.</p></div>
+<div class="section"><h2>Endringer i denne erklæringen</h2><p>Ved oppdatering publiseres den reviderte versjonen på denne URL-en med ny dato. Fortsatt bruk av ModePro etter en endring utgjør aksept av den oppdaterte erklæringen.</p></div>
+
+<div class="contact"><strong>ModePro</strong><br>Luxembourg<br>ModeProApp@proton.me</div>
 </div>
 
+<!-- LËTZEBUERGESCH -->
 <div id="lang-lb" hidden>
 <h1>Dateschutzrichtlinn</h1>
-<p class="updated">Lescht aktualiséiert: 7. Juni 2026</p>
-<div class="section">
-<h2>Keng Daten gesammelt</h2>
-<p>ModePro sammelt keng perséinlech Daten. All Informatioune, déi Dir erstellt, dorënner Reesen, Ausgaben, Budgeten, Aufgaben, Packlëschten, Kadolëschten, Evenementer a Fotoen, gi op Ärem Apparat gespäichert an an Ärem private iCloud-Container wann iCloud aktivéiert ass. Den Entwéckler huet keen Zougang zu Ären Daten.</p>
-</div>
-<div class="section">
-<h2>Veraarbechtung um Apparat</h2>
-<p>All Funktiounen, dorënner Rechnungsscannen, biometresch Authentifikatioun an Notifikatiounsplanung, gi komplett op Ärem Apparat veraarbecht. Keng Daten verloossen Ären Apparat, ausser Währungscoden déi un en Wiessele-Kurs-Service geschéckt ginn.</p>
-</div>
-<div class="section">
-<h2>Dateschutz-Berechtigungen</h2>
-<p>Kamera: Rechnunge fotograféieren an Biller ugehänken. Fotobibliothéik: Biller auswielen oder späicheren. Face ID oder Touch ID: Är Daten iwwert de Secure Enclave schützen. Notifikatiounen: Erënnerunge liwweren déi op Ärem Apparat geplangt sinn. Dir kënnt dës Berechtigunge jidderzeits an den Astellunge verwalten.</p>
-</div>
-<div class="section">
-<h2>Keen Tracking</h2>
-<p>ModePro enthält keng Drëtt-Partei-Analysen, Reklamm-Frameworks oder Tracking vun iergendenger Aart.</p>
-</div>
-<div class="section">
-<h2>In-App-Kaf</h2>
-<p>Abonnementer gi vum App Store veraarbecht. Den Entwéckler kritt oder späichert weder Är Bezuelesinformatiounen nach Ären Apple ID.</p>
-</div>
-<div class="section">
-<h2>Datelöschung</h2>
-<p>Läscht eenzel Elementer a ModePro oder läscht d'App fir all Daten ze läschen. Zitt Berechtigunge jidderzeits ënnert Astellungen > ModePro zréck.</p>
-</div>
-<div class="contact">
-<strong>ModePro</strong><br>
-Luxembourg<br>
-ModeProApp@proton.me
-</div>
+<p class="updated">Lescht aktualiséiert: 8. Juni 2026</p>
+
+<div class="section"><h2>Verantwortlechen</h2><p>ModePro, Lëtzebuerg. Fir Dateschutzfroen, kontaktéiert eis op ModeProApp@proton.me.</p></div>
+<div class="section"><h2>Keng Daten gesammelt</h2><p>ModePro sammelt, späichert a veraarbecht keng perséinlech Daten op engem externen Server. All Informatioune, déi Dir erstellt, dorënner Reesen, Ausgaben, Budgeten, Aufgaben, Packlëschten, Kadolëschten, Evenementer a Fotoen, gi exklusiv op Ärem Apparat gespäichert an an Ärem private iCloud-Container wann iCloud aktivéiert ass. Den Entwéckler huet zu keen Zäitpunkt Zougang zu Ären Daten.</p></div>
+<div class="section"><h2>Veraarbechtung um Apparat</h2><p>All Funktiounen gi komplett op Ärem Apparat veraarbecht. D'Rechnungsscannen benotzt Apple seng agebaute Vision-Framework fir Texterkennung. Fotoe vu Rechnunge ginn ni op e Server eropgelueden, an all extrahéierten Text a Beträg bleiwen nëmmen an Ären private Daten. Biometresch Authentifikatioun an Notifikatiounsplanung gi och lokal geréiert.</p></div>
+<div class="section"><h2>Wiessele-Kurs-Daten</h2><p>Fir aktuell Wiessele-Kursen unzëweisen, lued ModePro periodesch ëffentlech disponibel Kursdaten vun ExchangeRate-API (open.er-api.com, bedriwwe vun AYR Tech Pty Ltd, Südafrika) an, wann net disponibel, vu Frankfurter (api.frankfurter.dev, en Open-Source-Service vun der Europäescher Zentralbank) erof. Dës Ufroen enthalen keng perséinlech Daten. Keng Konto-Informatiounen, keen Apparat-Identifiant a keen Benotzer-erstallten Inhalt gëtt iwwerdroe. Awer d'IP-Adress vun Ärem Apparat ass inherent siichtbar fir dës Servicer als Deel vun all Internetverbindung. ModePro enthält och agebaute Wiessele-Kursen, déi voll Offline-Funktionalitéit ouni Netzwierkverbindung erméiglechen.</p></div>
+<div class="section"><h2>Dateschutz-Berechtigungen</h2><p>Kamera: Rechnunge fotograféieren an Biller ugehänken. Fotobibliothéik: Biller auswielen oder späicheren. Face ID oder Touch ID: Är Daten iwwert de Secure Enclave schützen. Notifikatiounen: Erënnerunge liwweren déi op Ärem Apparat geplangt sinn. All Berechtigunge si fakultativ. Dir kënnt se jidderzeits an den Astellungen > ModePro verwalten oder zréckzéien.</p></div>
+<div class="section"><h2>Keen Tracking</h2><p>ModePro enthält keng Drëtt-Partei-Analysen, Reklamm-Frameworks, Tracking-Pixelen oder Fingerprinting vun iergendenger Aart. D'App benotzt den Advertising Identifier (IDFA) net.</p></div>
+<div class="section"><h2>In-App-Kaf</h2><p>Abonnementer gi exklusiv vum App Store veraarbecht. Den Entwéckler kritt, huet keen Zougang zu oder späichert weder Är Bezuelesinformatiounen, Ären Apple ID nach Transaktiounsdetailer.</p></div>
+<div class="section"><h2>Dateschutz vu Kanner</h2><p>ModePro sammelt net bewosst perséinlech Daten vu Kanner ënner 16 Joer. Well d'App keng perséinlech Daten vun iergendengem Benotzer sammelt, ass keen Altersverifizéierungsmechanismus néideg.</p></div>
+<div class="section"><h2>Datelöschung</h2><p>Läscht eenzel Elementer a ModePro oder läscht d'App fir all lokal Daten ze läschen. Wann iCloud-Synchroniséierung aktivéiert ass, gi Daten och aus Ärem private iCloud-Container geläscht wann se aus der App geläscht ginn. Dir kënnt och iCloud-Stockage direkt ënner Astellungen > Apple-ID > iCloud verwalten.</p></div>
+<div class="section"><h2>Är Rechter ënnert der DSGVO</h2><p>Well ModePro keng perséinlech Daten erhieft oder veraarbecht, fannen d'Rechter op Zougang, Berichtigung, Läschung, Datenportabilitéit, Aschränkung an Widderspréch ënnert der Allgemenger Dateschutzveruerdnung (EU) 2016/679 keng praktesch Uwendung. Fir Froen, kontaktéiert eis op ModeProApp@proton.me. Dir hutt och d'Recht, eng Reklamatioun bei der Commission Nationale pour la Protection des Données (CNPD) anzereichen: 15 Boulevard du Jazz, L-4370 Belvaux, Lëtzebuerg, cnpd.public.lu.</p></div>
+<div class="section"><h2>Ännerunge vun dëser Richtlinn</h2><p>Bei enger Aktualiséierung gëtt déi iwwerschaffte Versioun mat engem neien Datum op dëser URL publizéiert. Weider Notzung vu ModePro no enger Ännerung bedeit Zoustëmmung zur aktualiséierter Richtlinn.</p></div>
+
+<div class="contact"><strong>ModePro</strong><br>Luxembourg<br>ModeProApp@proton.me</div>
 </div>
 
+<!-- ČEŠTINA -->
 <div id="lang-cs" hidden>
 <h1>Zásady ochrany osobních údajů</h1>
-<p class="updated">Poslední aktualizace: 7. června 2026</p>
-<div class="section">
-<h2>Žádná data nejsou shromažďována</h2>
-<p>ModePro neshromažďuje vaše osobní údaje. Veškeré informace, které vytvoříte, včetně cest, výdajů, rozpočtů, úkolů, balicích seznamů, seznamů dárků, událostí a fotografií, jsou uloženy na vašem zařízení a ve vašem soukromém kontejneru iCloud, pokud je iCloud povolen. Vývojář nemá přístup k vašim datům.</p>
-</div>
-<div class="section">
-<h2>Zpracování na zařízení</h2>
-<p>Všechny funkce, včetně skenování účtenek, biometrického ověřování a plánování oznámení, jsou zpracovávány výhradně na vašem zařízení. Žádná data neopouštějí vaše zařízení, s výjimkou kódů měn odesílaných službě směnných kurzů pro převod.</p>
-</div>
-<div class="section">
-<h2>Oprávnění ochrany soukromí</h2>
-<p>Fotoaparát: fotografování účtenek a připojování obrázků. Knihovna fotografií: výběr nebo ukládání obrázků. Face ID nebo Touch ID: ochrana vašich dat prostřednictvím Secure Enclave. Oznámení: doručování připomínek naplánovaných na vašem zařízení. Tato oprávnění můžete kdykoli spravovat v Nastavení.</p>
-</div>
-<div class="section">
-<h2>Žádné sledování</h2>
-<p>ModePro neobsahuje žádnou analytiku třetích stran, reklamní frameworky ani sledování jakéhokoli druhu.</p>
-</div>
-<div class="section">
-<h2>Nákupy v aplikaci</h2>
-<p>Předplatné jsou zpracovávána prostřednictvím App Store. Vývojář nepřijímá ani neukládá vaše platební údaje ani Apple ID.</p>
-</div>
-<div class="section">
-<h2>Smazání dat</h2>
-<p>Smažte jednotlivé položky v ModePro nebo odeberte aplikaci pro smazání všech dat. Oprávnění odvolejte kdykoli v Nastavení > ModePro.</p>
-</div>
-<div class="contact">
-<strong>ModePro</strong><br>
-Luxembourg<br>
-ModeProApp@proton.me
-</div>
+<p class="updated">Poslední aktualizace: 8. června 2026</p>
+
+<div class="section"><h2>Správce údajů</h2><p>ModePro, Lucembursko. Pro dotazy týkající se ochrany soukromí nás kontaktujte na ModeProApp@proton.me.</p></div>
+<div class="section"><h2>Žádná data nejsou shromažďována</h2><p>ModePro neshromažďuje, neukládá ani nezpracovává vaše osobní údaje na žádném externím serveru. Veškeré informace, které vytvoříte, včetně cest, výdajů, rozpočtů, úkolů, balicích seznamů, seznamů dárků, událostí a fotografií, jsou uloženy výhradně na vašem zařízení a ve vašem soukromém kontejneru iCloud, pokud je iCloud povolen. Vývojář nemá k vašim datům přístup v žádném okamžiku.</p></div>
+<div class="section"><h2>Zpracování na zařízení</h2><p>Všechny funkce jsou zpracovávány výhradně na vašem zařízení. Skenování účtenek využívá vestavěný framework Vision od Apple pro rozpoznávání textu. Fotografie účtenek se nikdy nenahrávají na žádný server a veškerý extrahovaný text a částky zůstávají uloženy pouze ve vašich soukromých datech. Biometrické ověřování a plánování oznámení se rovněž zpracovávají lokálně.</p></div>
+<div class="section"><h2>Údaje o směnných kurzech</h2><p>Pro zobrazení aktuálních směnných kurzů ModePro pravidelně stahuje veřejně dostupná data o kurzech z ExchangeRate-API (open.er-api.com, provozováno AYR Tech Pty Ltd, Jihoafrická republika) a v případě nedostupnosti z Frankfurter (api.frankfurter.dev, open source služba napájená Evropskou centrální bankou). Tyto požadavky neobsahují žádné osobní údaje. Nejsou přenášeny žádné informace o účtu, identifikátor zařízení ani uživatelem vytvořený obsah. IP adresa vašeho zařízení je však inherentně viditelná pro tyto služby jako součást jakéhokoli internetového připojení. ModePro také obsahuje vestavěné směnné kurzy umožňující plnou offline funkcionalitu bez síťového připojení.</p></div>
+<div class="section"><h2>Oprávnění ochrany soukromí</h2><p>Fotoaparát: fotografování účtenek a připojování obrázků. Knihovna fotografií: výběr nebo ukládání obrázků. Face ID nebo Touch ID: ochrana vašich dat prostřednictvím Secure Enclave. Oznámení: doručování připomínek naplánovaných na vašem zařízení. Všechna oprávnění jsou volitelná. Můžete je kdykoli spravovat nebo odvolat v Nastavení > ModePro.</p></div>
+<div class="section"><h2>Žádné sledování</h2><p>ModePro neobsahuje žádnou analytiku třetích stran, reklamní frameworky, sledovací pixely ani fingerprinting jakéhokoli druhu. Aplikace nepoužívá identifikátor reklamy (IDFA).</p></div>
+<div class="section"><h2>Nákupy v aplikaci</h2><p>Předplatné jsou zpracovávána výhradně prostřednictvím App Store. Vývojář nepřijímá, nemá přístup ani neukládá vaše platební údaje, Apple ID ani podrobnosti transakcí.</p></div>
+<div class="section"><h2>Ochrana soukromí dětí</h2><p>ModePro vědomě neshromažďuje osobní údaje od dětí mladších 16 let. Protože aplikace neshromažďuje osobní údaje od žádného uživatele, není vyžadován žádný mechanismus ověřování věku.</p></div>
+<div class="section"><h2>Smazání dat</h2><p>Smažte jednotlivé položky v ModePro nebo odeberte aplikaci pro smazání všech lokálních dat. Pokud je synchronizace iCloud povolena, data se z vašeho soukromého kontejneru iCloud odstraní také při smazání z aplikace. iCloud úložiště můžete také spravovat přímo v Nastavení > Apple ID > iCloud.</p></div>
+<div class="section"><h2>Vaše práva podle GDPR</h2><p>Protože ModePro neshromažďuje ani nezpracovává osobní údaje, práva na přístup, opravu, výmaz, přenositelnost, omezení a námitku podle Obecného nařízení o ochraně osobních údajů (EU) 2016/679 nenacházejí praktické uplatnění. V případě dotazů nás kontaktujte na ModeProApp@proton.me. Máte také právo podat stížnost u Commission Nationale pour la Protection des Données (CNPD), 15 Boulevard du Jazz, L-4370 Belvaux, Lucembursko, cnpd.public.lu.</p></div>
+<div class="section"><h2>Změny těchto zásad</h2><p>Při aktualizaci bude revidovaná verze zveřejněna na této URL s novým datem. Pokračování v používání ModePro po změně představuje souhlas s aktualizovanými zásadami.</p></div>
+
+<div class="contact"><strong>ModePro</strong><br>Luxembourg<br>ModeProApp@proton.me</div>
 </div>
 
+<!-- РУССКИЙ -->
 <div id="lang-ru" hidden>
 <h1>Политика конфиденциальности</h1>
-<p class="updated">Последнее обновление: 7 июня 2026 г.</p>
-<div class="section">
-<h2>Данные не собираются</h2>
-<p>ModePro не собирает ваши персональные данные. Вся информация, которую вы создаёте, включая поездки, расходы, бюджеты, задачи, списки вещей, списки подарков, события и фотографии, хранится на вашем устройстве и в вашем приватном контейнере iCloud, если iCloud включён. Разработчик не имеет доступа к вашим данным.</p>
-</div>
-<div class="section">
-<h2>Обработка на устройстве</h2>
-<p>Все функции, включая сканирование чеков, биометрическую аутентификацию и планирование уведомлений, обрабатываются исключительно на вашем устройстве. Никакие данные не покидают ваше устройство, за исключением кодов валют, отправляемых в сервис обменных курсов для конвертации.</p>
-</div>
-<div class="section">
-<h2>Разрешения конфиденциальности</h2>
-<p>Камера: фотографирование чеков и прикрепление изображений. Медиатека: выбор или сохранение изображений. Face ID или Touch ID: защита данных с помощью Secure Enclave. Уведомления: доставка напоминаний, запланированных на устройстве. Вы можете управлять этими разрешениями в Настройках в любое время.</p>
-</div>
-<div class="section">
-<h2>Без отслеживания</h2>
-<p>ModePro не содержит сторонней аналитики, рекламных фреймворков или отслеживания какого-либо рода.</p>
-</div>
-<div class="section">
-<h2>Покупки в приложении</h2>
-<p>Подписки обрабатываются App Store. Разработчик не получает и не хранит вашу платёжную информацию или Apple ID.</p>
-</div>
-<div class="section">
-<h2>Удаление данных</h2>
-<p>Удалите отдельные элементы в ModePro или удалите приложение для удаления всех данных. Отзовите разрешения в любое время в разделе Настройки > ModePro.</p>
-</div>
-<div class="contact">
-<strong>ModePro</strong><br>
-Luxembourg<br>
-ModeProApp@proton.me
-</div>
+<p class="updated">Последнее обновление: 8 июня 2026 г.</p>
+
+<div class="section"><h2>Контролёр данных</h2><p>ModePro, Люксембург. По вопросам конфиденциальности свяжитесь с нами по адресу ModeProApp@proton.me.</p></div>
+<div class="section"><h2>Данные не собираются</h2><p>ModePro не собирает, не хранит и не обрабатывает ваши персональные данные на каком-либо внешнем сервере. Вся информация, которую вы создаёте, включая поездки, расходы, бюджеты, задачи, списки вещей, списки подарков, события и фотографии, хранится исключительно на вашем устройстве и в вашем приватном контейнере iCloud, если iCloud включён. Разработчик не имеет доступа к вашим данным ни в какой момент.</p></div>
+<div class="section"><h2>Обработка на устройстве</h2><p>Все функции обрабатываются исключительно на вашем устройстве. Сканирование чеков использует встроенный фреймворк Apple Vision для распознавания текста. Фотографии чеков никогда не загружаются ни на какой сервер, и весь извлечённый текст и суммы остаются только в ваших приватных данных. Биометрическая аутентификация и планирование уведомлений также обрабатываются локально.</p></div>
+<div class="section"><h2>Данные обменных курсов</h2><p>Для отображения актуальных обменных курсов ModePro периодически загружает общедоступные данные о курсах из ExchangeRate-API (open.er-api.com, управляемого AYR Tech Pty Ltd, ЮАР) и, при недоступности, из Frankfurter (api.frankfurter.dev, сервис с открытым исходным кодом на базе данных Европейского центрального банка). Эти запросы не содержат персональных данных. Не передаётся информация об аккаунте, идентификатор устройства или созданный пользователем контент. Однако IP-адрес вашего устройства по своей природе виден этим сервисам как часть любого интернет-соединения. ModePro также включает встроенные обменные курсы, обеспечивая полную работу офлайн без сетевого подключения.</p></div>
+<div class="section"><h2>Разрешения конфиденциальности</h2><p>Камера: фотографирование чеков и прикрепление изображений. Медиатека: выбор или сохранение изображений. Face ID или Touch ID: защита данных с помощью Secure Enclave. Уведомления: доставка напоминаний, запланированных на устройстве. Все разрешения являются необязательными. Вы можете управлять ими или отозвать их в Настройках > ModePro в любое время.</p></div>
+<div class="section"><h2>Без отслеживания</h2><p>ModePro не содержит сторонней аналитики, рекламных фреймворков, пикселей отслеживания или фингерпринтинга какого-либо рода. Приложение не использует рекламный идентификатор (IDFA).</p></div>
+<div class="section"><h2>Покупки в приложении</h2><p>Подписки обрабатываются исключительно через App Store. Разработчик не получает, не имеет доступа и не хранит вашу платёжную информацию, Apple ID или детали транзакций.</p></div>
+<div class="section"><h2>Конфиденциальность детей</h2><p>ModePro не собирает сознательно персональные данные детей младше 16 лет. Поскольку приложение не собирает персональные данные ни от одного пользователя, механизм проверки возраста не требуется.</p></div>
+<div class="section"><h2>Удаление данных</h2><p>Удалите отдельные элементы в ModePro или удалите приложение для удаления всех локальных данных. Если синхронизация iCloud включена, данные также удаляются из вашего приватного контейнера iCloud при удалении из приложения. Вы также можете управлять хранилищем iCloud напрямую в Настройки > Apple ID > iCloud.</p></div>
+<div class="section"><h2>Ваши права по GDPR</h2><p>Поскольку ModePro не собирает и не обрабатывает персональные данные, права на доступ, исправление, удаление, переносимость данных, ограничение и возражение в соответствии с Общим регламентом по защите данных (ЕС) 2016/679 не находят практического применения. По вопросам обращайтесь по адресу ModeProApp@proton.me. Вы также имеете право подать жалобу в Национальную комиссию по защите данных Люксембурга (CNPD): 15 Boulevard du Jazz, L-4370 Belvaux, Luxembourg, cnpd.public.lu.</p></div>
+<div class="section"><h2>Изменения данной политики</h2><p>При обновлении пересмотренная версия будет опубликована по этому URL с новой датой. Продолжение использования ModePro после изменения означает принятие обновлённой политики.</p></div>
+
+<div class="contact"><strong>ModePro</strong><br>Luxembourg<br>ModeProApp@proton.me</div>
 </div>
 
 </div>
